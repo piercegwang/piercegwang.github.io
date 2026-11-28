@@ -12,6 +12,12 @@ const nav = [
 export default function Layout() {
   return (
     <div className="flex min-h-dvh flex-col">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-paper focus:px-4 focus:py-2 focus:font-semibold focus:text-ink focus:shadow-lg"
+      >
+        Skip to content
+      </a>
       <header className="sticky top-0 z-20 border-b border-ink/15 bg-paper/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-x-8 gap-y-3 px-6 py-4">
           <Link to="/" className="font-display text-2xl font-semibold tracking-tight hover:text-red">
@@ -33,18 +39,21 @@ export default function Layout() {
         </div>
       </header>
 
-      <main className="flex-1">
+      <main id="main" tabIndex={-1} className="flex-1 focus:outline-none">
         <Outlet />
       </main>
 
       <footer className="border-t border-ink/15 bg-ink text-paper">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-6 py-8 text-sm text-paper/70">
           <p>Pierce Wang, violin. New York.</p>
-          <p>
+          <nav aria-label="Tools" className="flex flex-wrap gap-x-6 gap-y-2">
+            <Link to="/tools/paganini" className="underline underline-offset-4 hover:text-paper">
+              Paganini technique map
+            </Link>
             <a href="mailto:pgw@juilliard.edu" className="underline underline-offset-4 hover:text-paper">
               pgw@juilliard.edu
             </a>
-          </p>
+          </nav>
         </div>
       </footer>
     </div>

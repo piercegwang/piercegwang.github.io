@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { repertoire, type RepertoireItem } from "../data";
 
 const statusLabel: Record<string, { symbol: string; text: string }> = {
@@ -51,6 +52,11 @@ export default function Repertoire() {
               <span className="font-semibold text-teal">–</span> {counts.wip} in progress
             </span>
           </p>
+          <p className="mt-6">
+            <Link to="/tools/paganini" className="font-semibold underline underline-offset-8 hover:text-red">
+              Technique map for the 24 Caprices
+            </Link>
+          </p>
         </div>
       </section>
 
@@ -101,7 +107,7 @@ export default function Repertoire() {
             {rows.length} of {repertoire.length} works
           </p>
 
-          <div className="overflow-x-auto border-t-2 border-ink">
+          <div className="overflow-x-auto border-t-2 border-ink md:overflow-visible">
             <table className="w-full min-w-[48rem] border-collapse text-left text-sm">
               <caption className="sr-only">Repertoire with status, composer, date and arrangement</caption>
               <thead className="sticky top-[10.5rem] z-[5] bg-paper">

@@ -62,3 +62,11 @@ export interface PhotoInfo {
 export interface ProsePage {
   sections: ProseSection[];
 }
+
+/** Written by hand from violin/paganini/caprices.json (copied, not moved). Scores run 0-10 per technique column. */
+export interface PaganiniData {
+  metaColumns: { id: string; label: string }[];
+  techniques: { id: string; label: string; sublabel?: string }[];
+  caprices: { id: string; key: string; time: string; scores: number[] }[];
+  totalTime: string;
+}

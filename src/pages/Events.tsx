@@ -76,7 +76,7 @@ function EventList({ title, events }: { title: string; events: Event[] }) {
       <h2 className="font-display text-4xl text-teal md:text-5xl">{title}</h2>
       {[...groups.entries()].map(([year, list]) => (
         <div key={year} className="mt-10">
-          <h3 className="font-display text-7xl leading-none text-teal/25 md:text-8xl">{year}</h3>
+          <h3 className="font-display text-7xl leading-none text-teal/80 md:text-8xl">{year}</h3>
           <ul className="mt-6">
             {list.map((event) => (
               <EventEntry key={event.id} event={event} />

@@ -8,6 +8,8 @@
   --color-ink: #0e0e10;
   --color-paper: #f2ece2;
   --color-red: #c41e3a;
+  /* Red for text on ink. Lifted from the same hue so it passes contrast on dark backgrounds. */
+  --color-red-bright: #e8465e;
   --color-teal: #1f5f63;
   --color-seafoam: #bfe0d8;
   --color-amber: #c2622d;
@@ -75,6 +77,120 @@
 .prose-pgw a {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/*
+ * Paganini technique map. Fixed column widths are set in the component so both tables line up.
+ * Only the horizontal overflow scrolls (on narrow screens), and the two tables scroll together.
+ */
+.heatmap-scroll {
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.heatmap {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: 0.84rem;
+  border: 1px solid rgb(14 14 16 / 0.15);
+  background: rgb(255 255 255 / 0.45);
+}
+
+.heatmap th,
+.heatmap td {
+  padding: 0.4rem 0.45rem;
+  line-height: 1.25;
+  vertical-align: middle;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  border-right: 1px solid rgb(14 14 16 / 0.12);
+  border-bottom: 1px solid rgb(14 14 16 / 0.12);
+  overflow: hidden;
+}
+
+.heatmap tr > :last-child {
+  border-right: none;
+}
+
+.heatmap .meta {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.heatmap thead th {
+  vertical-align: bottom;
+  padding-inline: 0.25rem;
+  background: #e9e1d2;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.heatmap thead .sub {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: rgb(14 14 16 / 0.7);
+}
+
+.heatmap .score {
+  font-weight: 600;
+}
+
+.heatmap tbody th {
+  font-weight: 600;
+}
+
+.heatmap button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Caprice rows: hover, then selection (teal bar on the first cell). */
+.heatmap tbody tr.caprice {
+  cursor: pointer;
+}
+
+.heatmap tbody tr.caprice:hover > .meta {
+  background: rgb(31 95 99 / 0.08);
+}
+
+.heatmap tbody tr.caprice.is-selected > .meta {
+  background: rgb(31 95 99 / 0.18);
+}
+
+.heatmap tbody tr.caprice.is-selected > .meta:first-child {
+  box-shadow: inset 3px 0 0 var(--color-teal);
+}
+
+.heatmap .is-hover-col {
+  filter: brightness(1.06);
+  box-shadow: inset 0 0 0 1px rgb(14 14 16 / 0.2);
+}
+
+.heatmap tbody.totals td,
+.heatmap tbody.totals th,
+.heatmap tbody.summary .meta {
+  background: rgb(31 95 99 / 0.12);
+  font-weight: 700;
+}
+
+.heatmap tbody.summary td {
+  font-weight: 700;
+}
+
+.heatmap tr.empty-row td {
+  text-align: left;
+  padding: 0.9rem 0.45rem;
+  color: rgb(14 14 16 / 0.7);
+  font-weight: 600;
+  background: rgb(255 255 255 / 0.3);
 }
 
 @media (prefers-reduced-motion: reduce) {

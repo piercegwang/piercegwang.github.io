@@ -49,3 +49,12 @@ for (const file of files) {
 
 await writeFile(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
 console.log(`wrote ${files.length} photos to public/photos and src/data/photos.json`);
+
+// Social preview (Open Graph / Twitter): the home page's B&W profile, cropped to 1200x630.
+const ogSource = join(originalsDir, "DSC09879_bw_landscape.jpg");
+await sharp(ogSource)
+  .rotate()
+  .resize({ width: 1200, height: 630, fit: "cover", position: "attention" })
+  .jpeg({ quality: 85, mozjpeg: true })
+  .toFile(join(root, "public/og.jpg"));
+console.log("wrote public/og.jpg (1200x630)");

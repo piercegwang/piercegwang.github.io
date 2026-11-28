@@ -16,7 +16,7 @@ export default function Home() {
       <section className="bg-ink text-paper">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-12 md:py-24">
           <div className="md:col-span-7">
-            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-red">Violinist</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-red-bright">Violinist</p>
             <h1 className="mt-4 font-display text-[clamp(4.5rem,13vw,12rem)] leading-[0.85] font-semibold tracking-tight">
               Pierce
               <br />
@@ -26,13 +26,13 @@ export default function Home() {
               Violinist based in New York, performing, recording and teaching.
             </p>
             <div className="mt-8 flex flex-wrap gap-6 text-lg font-medium">
-              <Link to="/events" className="underline underline-offset-8 hover:text-red">
+              <Link to="/events" className="underline underline-offset-8 hover:text-red-bright">
                 Events
               </Link>
-              <Link to="/media" className="underline underline-offset-8 hover:text-red">
+              <Link to="/media" className="underline underline-offset-8 hover:text-red-bright">
                 Recordings
               </Link>
-              <Link to="/biography" className="underline underline-offset-8 hover:text-red">
+              <Link to="/biography" className="underline underline-offset-8 hover:text-red-bright">
                 Biography
               </Link>
             </div>
@@ -78,7 +78,11 @@ export default function Home() {
                 Watch on the recordings page
               </Link>
             </div>
-            <Link to={`/media#${featured.id}`} className="group relative block aspect-video overflow-hidden bg-ink">
+            <Link
+              to={`/media#${featured.id}`}
+              aria-label={`Watch ${featured.work ?? featured.title}`}
+              className="group relative block aspect-video overflow-hidden bg-ink"
+            >
               <img
                 src={thumbnailUrl(featured.youtubeId)}
                 alt=""

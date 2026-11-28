@@ -1,1 +1,70 @@
-Readme file for the github pages project.
+#+title: piercewang.com
+
+Source for [[https://piercewang.com][piercewang.com]], the site of Pierce Wang, violinist. It is a static React site built with Vite, prerendered for each route, and deployed to GitHub Pages.
+
+Content lives in Org files. An Emacs script exports them to JSON, and React renders that JSON. To change a concert, a recording or a repertoire entry, edit the =.org= file and re-export. You don't touch HTML.
+
+* Commands
+
+| Command                              | What it does                                                    |
+|--------------------------------------+-----------------------------------------------------------------|
+| =npm install=                        | Install dependencies (once, or after =package.json= changes)    |
+| =npm run dev=                        | Local dev server with hot reload, at http://localhost:5173      |
+| =npm run build=                      | Production build into =dist/=, with every route prerendered     |
+| =npm run preview=                    | Serve the last build locally, at http://localhost:4173          |
+| =npm run typecheck=                  | TypeScript check (also checks that the JSON matches its types)  |
+| =npm run export=                     | Re-export =content/*.org= to =src/data/*.json= (needs Emacs)    |
+| =npm run images=                     | Regenerate web photos and the social image from the originals   |
+
+* Editing content
+
+All content is in =content/=:
+
+- =events.org=: one headline per event. Properties: =CUSTOM_ID=, =START= (a timestamp with the local time), =TZ= (for example =America/New_York=), =VENUE=, =ORG=, =LINK=. The body is the description.
+- =media.org=: one headline per recording. Properties: =TYPE= (=video= or =audio=), =URL= (the YouTube link; the video ID is read from it), =COMPOSER=, =WORK=, =PERFORMERS=, =RECORDED= (a date), =EVENT= (an event =CUSTOM_ID=, for a link back), and tags for the genre filter. =FEATURED= puts it first. =NEEDS_REVIEW= marks details still to be confirmed.
+- =repertoire.org=: one headline per work. The TODO state is =LEARNED=, =WIP= or =PERFORMED=. Properties: =COMPOSER=, =COMPOSED=, =ARRANGEMENT=. The category is the headline's outline path (parent headings joined with " / ").
+- =bio.org= and =studio.org=: prose sections. Each section has a =CUSTOM_ID=.
+
+After editing, run =npm run export=. The exporter stops with an error if a required property is missing, if a =CUSTOM_ID= is repeated, if a timestamp can't be read, or if a recording's =EVENT= names an event that doesn't exist.
+
+Do not edit =src/data/*.json= by hand. The exporter overwrites it. The exception is =src/data/paganini.json=, which is hand-maintained (see below).
+
+* Photos
+
+The full-resolution originals go in =photos/originals/=. That folder is gitignored, so they never enter the repository. Run =npm run images= to generate the web sizes in =public/photos/= and the manifest =src/data/photos.json=. Those generated files are committed, so the deploy build doesn't need the originals.
+
+* Structure
+
+| Path                    | Purpose                                                         |
+|-------------------------+-----------------------------------------------------------------|
+| =src/pages/=           | One component per page                                          |
+| =src/routes.tsx=       | Routes, and each page's title, description and social tags      |
+| =src/components/=      | Layout, photos, prose, and the =Seo= head component             |
+| =src/lib/=             | Date formatting, YouTube embeds, photo helpers, the Paganini color rules and selection storage |
+| =src/styles/index.css= | Design tokens (colors and fonts) and shared styles              |
+| =content/=             | Org source for events, recordings, repertoire, bio and studio   |
+| =scripts/export-org.el= | Emacs export from =content/= to JSON                           |
+| =scripts/build-images.mjs= | Photo pipeline                                              |
+| =public/=              | Files copied as they are: CNAME, favicon, sitemap, robots, the resume PDF, redirects from old URLs, and photos |
+| =archive/=             | The previous site and the files it used. Not deployed. See =archive/README.org= |
+
+* Pages
+
+- =/= (home), =/events=, =/media= (click-to-load YouTube recordings), =/repertoire=, =/biography=, =/teaching=, =/resume=
+- =/tools/paganini=: the Paganini Caprices technique map. The selected set is saved in the browser under the key =paganini-technique-selection=, the same key the old page used.
+
+** Paganini data
+
+=src/data/paganini.json= is a copy of the original =violin/paganini/caprices.json=. It is maintained by hand, so edit that file directly and keep its shape the same as =PaganiniData= in =src/data/types.ts=.
+
+* Old URLs
+
+The old site used =.html= addresses. Those are kept working with small static redirect pages in =public/=. Pages that were dropped redirect to =/events= or =/=. The old resume PDF path also still works.
+
+=sitemap.xml= and =robots.txt= are static files in =public/=. When a route is added or removed, update the sitemap too.
+
+* Deployment
+
+The GitHub Actions workflow in =.github/workflows/deploy.yml= builds the site and publishes =dist/= to GitHub Pages. It runs on pushes to =master= and can also be started by hand. The repository's Pages source must be set to "GitHub Actions".
+
+Every route is prerendered to HTML, so pages have real content for search engines and link previews without JavaScript. =dist/404.html= is the 404 page that GitHub Pages serves for unknown addresses.
