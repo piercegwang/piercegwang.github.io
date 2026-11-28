@@ -24,9 +24,7 @@ export default function Home() {
               <br />
               Wang
             </h1>
-            <p className="mt-8 max-w-md text-lg text-paper/80">
-              Violinist based in New York.
-            </p>
+            <p className="mt-8 max-w-md text-lg text-paper/80"></p>
             <div className="mt-8 flex flex-wrap gap-6 text-lg font-medium">
               <Link to="/events" className="underline underline-offset-8 hover:text-red-bright">
                 Events
