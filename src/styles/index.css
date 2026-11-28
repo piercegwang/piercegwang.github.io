@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens, drawn from the photos (see the plan's Palette section).
+ * Ink and paper are the base; red, teal and amber are the accents.
+ */
+@theme {
+  --color-ink: #0e0e10;
+  --color-paper: #f2ece2;
+  --color-red: #c41e3a;
+  --color-teal: #1f5f63;
+  --color-seafoam: #bfe0d8;
+  --color-amber: #c2622d;
+
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-red);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
