@@ -1,0 +1,38 @@
+{
+  "DSC09800_portrait_really_happy": {
+    "widths": [
+      640,
+      1280,
+      2048
+    ],
+    "width": 4672,
+    "height": 7008
+  },
+  "DSC09853": {
+    "widths": [
+      640,
+      1280,
+      2048
+    ],
+    "width": 4672,
+    "height": 7008
+  },
+  "DSC09879_bw_landscape": {
+    "widths": [
+      640,
+      1280,
+      2048
+    ],
+    "width": 7008,
+    "height": 4672
+  },
+  "PierceWang_landscape": {
+    "widths": [
+      640,
+      1280,
+      2048
+    ],
+    "width": 7008,
+    "height": 4672
+  }
+}

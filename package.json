@@ -8,13 +8,15 @@
     "build": "vite-react-ssg build",
     "preview": "vite preview",
     "export": "emacs --batch -l scripts/export-org.el",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "images": "node scripts/build-images.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^6.30.6",
+    "sharp": "^0.35.6",
     "vite-react-ssg": "^0.9.2"
   },
   "devDependencies": {
