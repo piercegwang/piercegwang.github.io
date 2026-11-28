@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-11-handel-messiah",
+    "title": "Handel Messiah",
+    "start": "2026-12-11T00:00:00-06:00",
+    "timezone": "America/Chicago",
+    "venue": "TBD",
+    "organization": "TBD",
+    "body": null
+  },
+  {
     "id": "2026-08-22-caprices-sfcm",
     "title": "Paganini: 24 Caprices for Solo Violin, Op. 1",
     "start": "2026-08-22T17:00:00-07:00",
