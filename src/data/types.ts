@@ -52,6 +52,13 @@ export interface ProseSection {
   body: string | null;
 }
 
+/** Written by scripts/build-images.mjs. Widths are the generated sizes in public/photos. */
+export interface PhotoInfo {
+  widths: number[];
+  width: number;
+  height: number;
+}
+
 export interface ProsePage {
   sections: ProseSection[];
 }

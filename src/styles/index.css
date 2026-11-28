@@ -33,6 +33,50 @@
   }
 }
 
+/* Exported Org HTML: paragraphs, lists and superscript footnote marks. */
+.prose-pgw {
+  @apply leading-relaxed;
+}
+
+.prose-pgw > * + * {
+  margin-top: 1em;
+}
+
+.prose-pgw ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.prose-pgw li {
+  position: relative;
+  padding-left: 1.4em;
+}
+
+.prose-pgw li + li {
+  margin-top: 0.35em;
+}
+
+.prose-pgw li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 0.8em;
+  height: 2px;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+.prose-pgw sup {
+  font-size: 0.7em;
+  line-height: 0;
+}
+
+.prose-pgw a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
