@@ -1,0 +1,29 @@
+#+title: Archive of the previous site
+
+Legacy files from the Emacs/Org-exported site. Paths match their original locations in the repository, so =git log --follow= still works. Nothing in this folder is deployed.
+
+* Moved files and what replaced them
+
+| Original path                                          | Replaced by                                             |
+|--------------------------------------------------------+---------------------------------------------------------|
+| =index.html=, =button_style.css=                       | React home page (=/=) and the new stylesheet            |
+| =violin/biography.html=                                | =/biography= (from =content/bio.org=)                   |
+| =violin/repertoire.html=                               | =/repertoire= (from =content/repertoire.org=)           |
+| =violin/studio_policies.html=                          | =/teaching= (from =content/studio.org=)                 |
+| =2023/01/TheYsayeProject.html=, =Ysaye.css=            | Dropped page; old URL redirects to =/events=            |
+| =2023/10/observer.html=                                | Dropped page; old URL redirects to =/=                  |
+| =2024/05/senior_boncert/= (program, QR page, figure, PDFs) | Dropped page; QR URL redirects to =/events=         |
+| =2024/05/yangshencun_recital/= (program, sheet music)  | Dropped page; old URL redirects to =/events=            |
+| =2026/paganini_project/flyer.jpg=                      | Not used (Paganini project page dropped)                |
+| =emacs/org-heatmap.js=, =org-heatmap.css=              | Not used; the heatmap is ported into React               |
+| =games/boggle/=                                        | Dropped tool                                            |
+| =css/style.css=, =styles/style.css=, =temporary/css/style.css= | Not used; superseded by the new stylesheet      |
+| =favicon.ico=                                          | Not used; a new favicon is needed                       |
+| =ohs/research_paper/PGW_OCRA1_FaithExistentialism_FinalDraft.pdf= | Not used on the new site                 |
+| =photos/*_compressed.jpg=                              | Design previews only; the build generates its own sizes |
+
+* Still in place (intentionally)
+
+- =violin/paganini/= (HTML, CSS, JS): moves here after the React port in step 4. =caprices.json= is copied into =src/data/= and stays until then.
+- =violin/resume.pdf=: moves to =public/= for the =/resume= route.
+- =CNAME=: moves to =public/= during the scaffold step. It stays at the root until then so the live site keeps its custom domain.
