@@ -54,8 +54,8 @@ export default function Layout() {
             <Link to="/tools/paganini" className="underline underline-offset-4 hover:text-paper">
               Paganini technique map
             </Link>
-            <a href="mailto:pgw@juilliard.edu" className="underline underline-offset-4 hover:text-paper">
-              pgw@juilliard.edu
+            <a href="mailto:pierce.wang.violin@gmail.com" className="underline underline-offset-4 hover:text-paper">
+              pierce.wang.violin@gmail.com
             </a>
           </nav>
         </div>
