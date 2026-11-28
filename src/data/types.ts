@@ -38,8 +38,6 @@ export interface Recording {
 
 export interface RepertoireItem {
   title: string;
-  /** "performed" | "learned" | "wip" | "none". The exporter enforces the values. */
-  status: string;
   category: string;
   composer?: string;
   composed?: string;

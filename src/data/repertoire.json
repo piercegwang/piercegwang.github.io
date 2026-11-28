@@ -1,7 +1,6 @@
 [
   {
     "title": "Partita No. 1 in B Minor, BWV 1002",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
@@ -9,7 +8,6 @@
   },
   {
     "title": "Partita No. 2 in D Minor, BWV 1004",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
@@ -17,7 +15,6 @@
   },
   {
     "title": "Partita No. 3 in E major, BWV 1006",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
@@ -25,7 +22,6 @@
   },
   {
     "title": "Sonata No. 1 in G minor, BWV 1001",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
@@ -33,7 +29,6 @@
   },
   {
     "title": "Sonata No. 2 in A minor, BWV 1003",
-    "status": "learned",
     "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
@@ -41,7 +36,6 @@
   },
   {
     "title": "Sonata No. 3 in C major, BWV 1005",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
@@ -49,7 +43,6 @@
   },
   {
     "title": "Una Limosna Por el Amore de Dios",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Barrios, Augustín",
     "composed": "1944",
@@ -57,7 +50,6 @@
   },
   {
     "title": "The Red Violin Caprices",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Corigliano, John",
     "composed": "1999",
@@ -65,7 +57,6 @@
   },
   {
     "title": "Grand Caprice on Schubert's 'Der Erlkönig, D.328', Op. 26",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ernst, Heinrich Wilhelm",
     "composed": "1854",
@@ -73,7 +64,6 @@
   },
   {
     "title": "The Last Rose of Summer, Polyphonic Study No. 6",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ernst, Heinrich Wilhelm",
     "composed": "1864",
@@ -81,7 +71,6 @@
   },
   {
     "title": "Brahms Violin Concerto Cadenza",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Heifetz, Jascha",
     "composed": "1940",
@@ -89,7 +78,6 @@
   },
   {
     "title": "Recitativo und Scherzo-Caprice, Op.6",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Kreisler, Fritz",
     "composed": "1911",
@@ -97,7 +85,6 @@
   },
   {
     "title": "Fiddle Dance Suite: 1. Sidestep Reel",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Marsalis, Wynton",
     "composed": "2018",
@@ -105,7 +92,6 @@
   },
   {
     "title": "Perpetuum Mobile",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Novacek, Ottokar",
     "composed": "1895",
@@ -113,7 +99,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 01",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -121,7 +106,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 02",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -129,7 +113,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 03",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -137,7 +120,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 04",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -145,7 +127,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 05",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -153,7 +134,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 06",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -161,7 +141,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 07",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -169,7 +148,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 08",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -177,7 +155,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 09",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -185,7 +162,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 10",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -193,7 +169,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 11",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -201,7 +176,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 12",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -209,7 +183,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 13",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -217,7 +190,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 14",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -225,7 +197,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 15",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -233,7 +204,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 16",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -241,7 +211,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 17",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -249,7 +218,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 18",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -257,7 +225,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 19",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -265,7 +232,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 20",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -273,7 +239,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 21",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -281,7 +246,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 22",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -289,7 +253,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 23",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -297,7 +260,6 @@
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 24",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
@@ -305,7 +267,6 @@
   },
   {
     "title": "Violin Sonata No. 12 in E minor, Op. 3",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1819",
@@ -313,7 +274,6 @@
   },
   {
     "title": "Visions: III. Lament for Jerusalem",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Rutter, John",
     "composed": "2016",
@@ -321,7 +281,6 @@
   },
   {
     "title": "L'arte del arco (\"The Art of Bowing\")",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Tartini, Giuseppe",
     "composed": "1798",
@@ -329,7 +288,6 @@
   },
   {
     "title": "Chaconne, in G minor",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Vitali, Tomaso Antonio",
     "composed": "1745",
@@ -337,7 +295,6 @@
   },
   {
     "title": "Légende, Op. 17",
-    "status": "learned",
     "category": "Violin Solo",
     "composer": "Wieniawski, Henri",
     "composed": "1859",
@@ -345,7 +302,6 @@
   },
   {
     "title": "Etudes-Caprices Op. 18, No. 4 in A minor",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Wieniawski, Henri",
     "composed": "1862",
@@ -353,7 +309,6 @@
   },
   {
     "title": "Etudes-Caprices Op. 18, No. 5 in E major",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Wieniawski, Henri",
     "composed": "1862",
@@ -361,7 +316,6 @@
   },
   {
     "title": "Sonata for Solo Violin, Op. 27 No. 1 'Joseph Szigeti'",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
@@ -369,7 +323,6 @@
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 2 'Jacques Thibaud'",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
@@ -377,7 +330,6 @@
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 3 \"Ballade\"",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
@@ -385,7 +337,6 @@
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 4 'Fritz Kreisler'",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
@@ -393,7 +344,6 @@
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 5 'Mathieu Crickboom'",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
@@ -401,7 +351,6 @@
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 6 'Manuel Quiroga'",
-    "status": "performed",
     "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
@@ -409,7 +358,6 @@
   },
   {
     "title": "The Dounis Fundamental Trill Studies",
-    "status": "learned",
     "category": "Exercises/Caprices",
     "composer": "Dounis, Demetrius Constantine",
     "composed": "1925",
@@ -417,7 +365,6 @@
   },
   {
     "title": "The Dounis Violin Player's Daily Dozen",
-    "status": "learned",
     "category": "Exercises/Caprices",
     "composer": "Dounis, Demetrius Constantine",
     "composed": "1925",
@@ -425,7 +372,6 @@
   },
   {
     "title": "Das Skalensystem (Scale)",
-    "status": "performed",
     "category": "Exercises/Caprices",
     "composer": "Flesch, Carl",
     "composed": "1926",
@@ -433,7 +379,6 @@
   },
   {
     "title": "Études ou caprices",
-    "status": "wip",
     "category": "Exercises/Caprices",
     "composer": "Kreutzer, Rodolphe",
     "composed": "1805",
@@ -441,7 +386,6 @@
   },
   {
     "title": "24 Caprices for Solo Violin, Op.22",
-    "status": "wip",
     "category": "Exercises/Caprices",
     "composer": "Rode, Pierre",
     "composed": "1819",
@@ -449,7 +393,6 @@
   },
   {
     "title": "Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015",
-    "status": "learned",
     "category": "Violin and Piano",
     "composer": "Bach, Johann Sebastian",
     "composed": "1723",
@@ -457,7 +400,6 @@
   },
   {
     "title": "Romanian Folk Dances, Sz.56",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Bartók, Béla",
     "composed": "1915",
@@ -465,7 +407,6 @@
   },
   {
     "title": "Scherzo fantastique, Op.25 \"La ronde des Lutins\"",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Bazzini, Antonio",
     "composed": "1853",
@@ -473,7 +414,6 @@
   },
   {
     "title": "Romance, Op. 23",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Beach, Amy",
     "composed": "1893",
@@ -481,7 +421,6 @@
   },
   {
     "title": "Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Beethoven, Ludwig van",
     "composed": "1798",
@@ -489,7 +428,6 @@
   },
   {
     "title": "Violin Sonata No.7, Op.30 No.2 in C minor",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Beethoven, Ludwig van",
     "composed": "1802",
@@ -497,7 +435,6 @@
   },
   {
     "title": "Violin Sonata No.1, Op.78",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Brahms, Johannes",
     "composed": "1879",
@@ -505,7 +442,6 @@
   },
   {
     "title": "Violin Sonata No.2, Op.100",
-    "status": "learned",
     "category": "Violin and Piano",
     "composer": "Brahms, Johannes",
     "composed": "1886",
@@ -513,7 +449,6 @@
   },
   {
     "title": "Sicilienne",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Dushkin, Samuel",
     "composed": "1924",
@@ -521,7 +456,6 @@
   },
   {
     "title": "Romantic Pieces, Op. 75, Nos. 1 & 2",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Dvořák, Antonín",
     "composed": "1887",
@@ -529,7 +463,6 @@
   },
   {
     "title": "Salut d'Amour",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Elgar, Edvard",
     "composed": "1888",
@@ -537,7 +470,6 @@
   },
   {
     "title": "Violin Sonata No. 1 in A major, Op. 13",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Fauré, Gabriel",
     "composed": "1876",
@@ -545,7 +477,6 @@
   },
   {
     "title": "Por Una Cabeza / Tango (arr. John Williams)",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Gardel, Carlos",
     "composed": "2009",
@@ -553,7 +484,6 @@
   },
   {
     "title": "Melodie (\"Dance of the Blessed Spirits\"), Orfeo ed Euridice",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Gluck, Christoph Willibald",
     "composed": "1762",
@@ -561,7 +491,6 @@
   },
   {
     "title": "Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Grieg, Edvard",
     "composed": "1867",
@@ -569,7 +498,6 @@
   },
   {
     "title": "Violin Sonata in D Major, HWV 371 Mvts 1 & 2",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Handel, George Frideric",
     "composed": "1750",
@@ -577,7 +505,6 @@
   },
   {
     "title": "Allegro Brillante, Op. 19",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Have, William ten",
     "composed": "1885",
@@ -585,7 +512,6 @@
   },
   {
     "title": "Caprice",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Kissine, Victor",
     "composed": "2011",
@@ -593,7 +519,6 @@
   },
   {
     "title": "Sicilienne and Rigoudan",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Kreisler, Fritz",
     "composed": "1910",
@@ -601,7 +526,6 @@
   },
   {
     "title": "Tambourin Chinois, Op. 3",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Kreisler, Fritz",
     "composed": "1910",
@@ -609,7 +533,6 @@
   },
   {
     "title": "4 Morceaux, Op.82",
-    "status": "wip",
     "category": "Violin and Piano",
     "composer": "Moszkowski, Moritz",
     "composed": "1909",
@@ -617,7 +540,6 @@
   },
   {
     "title": "Serenade No. 7 in D major, K. 250, \"Haffner\": IV. Rondo (arr. Kreisler)",
-    "status": "learned",
     "category": "Violin and Piano",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1779",
@@ -625,7 +547,6 @@
   },
   {
     "title": "The Witches' Dance (arr. F. Kreisler)",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Paganini, Niccolò",
     "composed": "1813",
@@ -633,7 +554,6 @@
   },
   {
     "title": "Variations on 'I palpiti', Op.13",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Paganini, Niccolò",
     "composed": "1828",
@@ -641,7 +561,6 @@
   },
   {
     "title": "Danse Macabre, Op.40",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Saint-Saëns, Camille",
     "composed": "1874",
@@ -649,7 +568,6 @@
   },
   {
     "title": "Spanish Dances, Op.23 \"Zapateado\"",
-    "status": "learned",
     "category": "Violin and Piano",
     "composer": "Sarasate, Pablo de",
     "composed": "1880",
@@ -657,7 +575,6 @@
   },
   {
     "title": "Introduction et Tarantelle, Op. 43",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Sarasate, Pablo de",
     "composed": "1899",
@@ -665,7 +582,6 @@
   },
   {
     "title": "Violin Sonata No. 1 in D major, D.384",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Schubert, Franz",
     "composed": "1816",
@@ -673,7 +589,6 @@
   },
   {
     "title": "Suite Italienne (I-IV)",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Stravinsky, Igor",
     "composed": "1920",
@@ -681,7 +596,6 @@
   },
   {
     "title": "Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')",
-    "status": "performed",
     "category": "Violin and Piano",
     "composer": "Tartini, Giuseppe",
     "composed": "1799",
@@ -689,7 +603,6 @@
   },
   {
     "title": "Violin Concerto No. 1 in A minor",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Accolay, Jean-Baptiste",
     "composed": "1868",
@@ -697,7 +610,6 @@
   },
   {
     "title": "Concerto for Violin & Orchestra (2005)",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Actor, Lee",
     "composed": "2005",
@@ -705,7 +617,6 @@
   },
   {
     "title": "Violin Concerto No. 2 in E major, BWV 1042",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Bach, Johann Sebastian",
     "composed": "1718",
@@ -713,7 +624,6 @@
   },
   {
     "title": "Violin Concerto, Op. 14",
-    "status": "wip",
     "category": "Concertos & Works with Orchestra",
     "composer": "Barber, Samuel",
     "composed": "1939",
@@ -721,7 +631,6 @@
   },
   {
     "title": "Bartok Violin Concerto No. 2",
-    "status": "wip",
     "category": "Concertos & Works with Orchestra",
     "composer": "Bartók, Béla",
     "composed": "1938",
@@ -729,7 +638,6 @@
   },
   {
     "title": "Violin Concerto, Op.77",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Brahms, Johannes",
     "composed": "1878",
@@ -737,7 +645,6 @@
   },
   {
     "title": "Violin Concerto No. 1 in G minor, Op. 26",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Bruch, Max",
     "composed": "1866",
@@ -745,7 +652,6 @@
   },
   {
     "title": "Violin Concerto, Op. 53",
-    "status": "wip",
     "category": "Concertos & Works with Orchestra",
     "composer": "Dvořák, Antonin",
     "composed": "1879",
@@ -753,7 +659,6 @@
   },
   {
     "title": "Ballade for Violin and Orchestra, Op. 4, in A major",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Enescu, George",
     "composed": "1895",
@@ -761,7 +666,6 @@
   },
   {
     "title": "Butterfly Lovers' Violin Concerto (梁祝小提琴协奏曲)",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Gang, Chen (陈钢) and Zhanhao, He (何占豪)",
     "composed": "1959",
@@ -769,7 +673,6 @@
   },
   {
     "title": "Violin Concerto, Op. 82",
-    "status": "wip",
     "category": "Concertos & Works with Orchestra",
     "composer": "Glazunov, Aleksandr",
     "composed": "1904",
@@ -777,7 +680,6 @@
   },
   {
     "title": "Violin Concerto in C Major, Op. 48",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Kabalevsky, Dmitry",
     "composed": "1948",
@@ -785,7 +687,6 @@
   },
   {
     "title": "Violin Concerto in E Minor",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Konyus (Conus), Yuly",
     "composed": "1896",
@@ -793,7 +694,6 @@
   },
   {
     "title": "Violin Concerto, Op. 64",
-    "status": "learned",
     "category": "Concertos & Works with Orchestra",
     "composer": "Mendelssohn, Felix",
     "composed": "1844",
@@ -801,7 +701,6 @@
   },
   {
     "title": "Violin Concerto No. 3 in G major, K.216",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1775",
@@ -809,7 +708,6 @@
   },
   {
     "title": "Violin Concerto No. 4 in D major, K.218",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1775",
@@ -817,7 +715,6 @@
   },
   {
     "title": "Violin Concerto No. 5 in A major, K. 219",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1775",
@@ -825,7 +722,6 @@
   },
   {
     "title": "Violin Concerto No. 1 in D Major, Op. 19",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Prokofiev, Sergei",
     "composed": "1917",
@@ -833,7 +729,6 @@
   },
   {
     "title": "Concert Fantasia on Russian Themes, Op.33",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Rimsky-Korsakov, Nikolay",
     "composed": "1887",
@@ -841,7 +736,6 @@
   },
   {
     "title": "Zigeunerweisen",
-    "status": "learned",
     "category": "Concertos & Works with Orchestra",
     "composer": "Sarasate, Pablo de",
     "composed": "1878",
@@ -849,7 +743,6 @@
   },
   {
     "title": "The Carmen Fantasy, Op. 25",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Sarasate, Pablo de",
     "composed": "1882",
@@ -857,7 +750,6 @@
   },
   {
     "title": "Violin Concerto No. 1",
-    "status": "learned",
     "category": "Concertos & Works with Orchestra",
     "composer": "Shostakovich, Dmitri",
     "composed": "1803",
@@ -865,7 +757,6 @@
   },
   {
     "title": "Violin Concerto in D minor, Op. 47",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Sibelius, Jean",
     "composed": "1904",
@@ -873,7 +764,6 @@
   },
   {
     "title": "Meditation, from Souvenir d'un lieu cher (“Memory of a Dear Place”), Op. 42, No. 1",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composed": "1878",
@@ -881,7 +771,6 @@
   },
   {
     "title": "Violin Concerto in D major, Op. 35",
-    "status": "learned",
     "category": "Concertos & Works with Orchestra",
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composed": "1878",
@@ -889,7 +778,6 @@
   },
   {
     "title": "Concerto No.1 in E major, Op.8, RV 269, \"La primavera\" (Spring)",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Vivaldi, Antonio",
     "composed": "1723",
@@ -897,7 +785,6 @@
   },
   {
     "title": "Violin Concerto in F minor, RV 297 'L'inverno' (\"Winter\")",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Vivaldi, Antonio",
     "composed": "1723",
@@ -905,7 +792,6 @@
   },
   {
     "title": "Violin Concerto in B minor",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Walton, William",
     "composed": "1939",
@@ -913,7 +799,6 @@
   },
   {
     "title": "\"Carmen\" Fantasy for Violin and Orchestra",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Waxman, Franz",
     "composed": "1946",
@@ -921,7 +806,6 @@
   },
   {
     "title": "Violin Concerto No. 1, Op. 14",
-    "status": "performed",
     "category": "Concertos & Works with Orchestra",
     "composer": "Wieniawski, Henri",
     "composed": "1852",
@@ -929,7 +813,6 @@
   },
   {
     "title": "Violin Concerto No. 2, Op. 22",
-    "status": "learned",
     "category": "Concertos & Works with Orchestra",
     "composer": "Wieniawski, Henri",
     "composed": "1862",
@@ -937,7 +820,6 @@
   },
   {
     "title": "String Quartet No.2, Op.18 No.2",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1800",
@@ -945,7 +827,6 @@
   },
   {
     "title": "String Quartet No.5, Op.18 No.5",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1800",
@@ -953,7 +834,6 @@
   },
   {
     "title": "String Quartet No. 10, Op. 74",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1809",
@@ -961,7 +841,6 @@
   },
   {
     "title": "String Quartet No. 15 in A minor, Op. 132",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1825",
@@ -969,7 +848,6 @@
   },
   {
     "title": "String Quartet No. 14 in C# minor, Op. 131",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1826",
@@ -977,7 +855,6 @@
   },
   {
     "title": "String Quartet No. 4 \"United Quartet\"",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Cowell, Henry",
     "composed": "1936",
@@ -985,7 +862,6 @@
   },
   {
     "title": "String Quartet No. 13",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Dvořák, Antonín",
     "composed": "1895",
@@ -993,7 +869,6 @@
   },
   {
     "title": "String Quartet Op. 20 No. 5 in F minor",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Haydn, Joseph",
     "composed": "1772",
@@ -1001,7 +876,6 @@
   },
   {
     "title": "String Quartet No. 103, Op. 76 \"Emperor Quartet\"",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Haydn, Joseph",
     "composed": "1797",
@@ -1009,7 +883,6 @@
   },
   {
     "title": "String Quartet Op. 76 No. 6",
-    "status": "wip",
     "category": "Chamber Music / String Quartet",
     "composer": "Haydn, Joseph",
     "composed": "1797",
@@ -1017,7 +890,6 @@
   },
   {
     "title": "Psycho Suite",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Herrmann, Bernard",
     "composed": "1960",
@@ -1025,7 +897,6 @@
   },
   {
     "title": "String Quartet No.2 'Listy důvěrné'",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Janáček, Leoš",
     "composed": "1928",
@@ -1033,7 +904,6 @@
   },
   {
     "title": "String Quartet No. 19 in C major, K. 465 \"Dissonance\"",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1785",
@@ -1041,7 +911,6 @@
   },
   {
     "title": "String Quartet No. 20 in D, K.499 \"Hoffmeister\": IV. Allegro",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1786",
@@ -1049,7 +918,6 @@
   },
   {
     "title": "String Quartet No.23 in F major, K.590",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1790",
@@ -1057,7 +925,6 @@
   },
   {
     "title": "String Quartet No. 13, D 804 \"Rosamunde\"",
-    "status": "learned",
     "category": "Chamber Music / String Quartet",
     "composer": "Schubert, Franz",
     "composed": "1824",
@@ -1065,7 +932,6 @@
   },
   {
     "title": "String Quartet No. 14 in D minor, D. 810 \"Death and the Maiden\"",
-    "status": "performed",
     "category": "Chamber Music / String Quartet",
     "composer": "Schubert, Franz",
     "composed": "1824",
@@ -1073,7 +939,6 @@
   },
   {
     "title": "Piano Trio No. 1 in D minor, Op. 32",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Arensky, Anton",
     "composed": "1894",
@@ -1081,7 +946,6 @@
   },
   {
     "title": "Piano Trio in C Minor, Op. 1, No. 3",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Beethoven, Ludwig van",
     "composed": "1795",
@@ -1089,7 +953,6 @@
   },
   {
     "title": "Piano Trio in E-flat Major, Op. 1, No. 1",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Beethoven, Ludwig van",
     "composed": "1795",
@@ -1097,7 +960,6 @@
   },
   {
     "title": "Piano Trio No. 2 in C Major, Op. 87",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Brahms, Johannes",
     "composed": "1882",
@@ -1105,7 +967,6 @@
   },
   {
     "title": "Piano Trio No. 4 in E minor, Op. 90, B. 166 \"Dumky\"",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Dvořák, Antonin",
     "composed": "1891",
@@ -1113,7 +974,6 @@
   },
   {
     "title": "Piano Trio No. 1 in D Minor, Op. 49",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Mendelssohn, Felix",
     "composed": "1839",
@@ -1121,7 +981,6 @@
   },
   {
     "title": "Primavera porteña (Spring) Arr. Piano Trio",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Piazzolla, Astor",
     "composed": "1970",
@@ -1129,7 +988,6 @@
   },
   {
     "title": "Piano Trio No. 2 in F major, Op. 80",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Schumann, Robert",
     "composed": "1847",
@@ -1137,7 +995,6 @@
   },
   {
     "title": "Piano Trio No. 3 in G minor",
-    "status": "wip",
     "category": "Chamber Music / Piano Trio",
     "composer": "Schumann, Robert",
     "composed": "1851",
@@ -1145,7 +1002,6 @@
   },
   {
     "title": "Piano Trio No. 1, Op. 8, in C minor",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Shostakovich, Dmitri",
     "composed": "1923",
@@ -1153,7 +1009,6 @@
   },
   {
     "title": "Piano Trio No. 2 in E minor, Op. 67",
-    "status": "performed",
     "category": "Chamber Music / Piano Trio",
     "composer": "Shostakovich, Dmitri",
     "composed": "1944",
@@ -1161,7 +1016,6 @@
   },
   {
     "title": "Piano Quintet, Op. 34 (Mvmt. I)",
-    "status": "performed",
     "category": "Chamber Music / Piano Quintet",
     "composer": "Brahms, Johannes",
     "composed": "1865",
@@ -1169,7 +1023,6 @@
   },
   {
     "title": "Piano Quintet in A major, Op. 81",
-    "status": "performed",
     "category": "Chamber Music / Piano Quintet",
     "composer": "Dvořák, Antonin",
     "composed": "1887",
@@ -1177,7 +1030,6 @@
   },
   {
     "title": "Piano Quintet in G minor, Op. 57 (Mvmt. I)",
-    "status": "performed",
     "category": "Chamber Music / Piano Quintet",
     "composer": "Shostakovich, Dmitri",
     "composed": "1940",
@@ -1185,7 +1037,6 @@
   },
   {
     "title": "String Quintet No.2, Op.87",
-    "status": "performed",
     "category": "Chamber Music / String Quintet",
     "composer": "Mendelssohn, Felix",
     "composed": "1845",
@@ -1193,7 +1044,6 @@
   },
   {
     "title": "String Quintet, D.956",
-    "status": "performed",
     "category": "Chamber Music / String Quintet",
     "composer": "Schubert, Franz",
     "composed": "1828",
@@ -1201,7 +1051,6 @@
   },
   {
     "title": "String Sextet No. 1 in B-flat major Op. 18",
-    "status": "performed",
     "category": "Chamber Music / String Sextet",
     "composer": "Brahms, Johannes",
     "composed": "1860",
@@ -1209,7 +1058,6 @@
   },
   {
     "title": "Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015",
-    "status": "learned",
     "category": "Chamber Music / Sonatas",
     "composer": "Bach, Johann Sebastian",
     "composed": "1723",
@@ -1217,7 +1065,6 @@
   },
   {
     "title": "Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Beethoven, Ludwig van",
     "composed": "1798",
@@ -1225,7 +1072,6 @@
   },
   {
     "title": "Violin Sonata No.7, Op.30 No.2 in C minor",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Beethoven, Ludwig van",
     "composed": "1802",
@@ -1233,7 +1079,6 @@
   },
   {
     "title": "The Violin Sonata No. 9, Op. 47 in A major \"Kreutzer Sonata\"",
-    "status": "wip",
     "category": "Chamber Music / Sonatas",
     "composer": "Beethoven, Ludwig van",
     "composed": "1805",
@@ -1241,7 +1086,6 @@
   },
   {
     "title": "Violin Sonata No.1, Op.78",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Brahms, Johannes",
     "composed": "1879",
@@ -1249,7 +1093,6 @@
   },
   {
     "title": "Violin Sonata No.2, Op.100",
-    "status": "learned",
     "category": "Chamber Music / Sonatas",
     "composer": "Brahms, Johannes",
     "composed": "1886",
@@ -1257,7 +1100,6 @@
   },
   {
     "title": "Violin Sonata No. 1 in A major, Op. 13",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Fauré, Gabriel",
     "composed": "1876",
@@ -1265,7 +1107,6 @@
   },
   {
     "title": "Sonata in A minor for Piano and Violin",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Franck, César",
     "composed": "1886",
@@ -1273,7 +1114,6 @@
   },
   {
     "title": "Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Grieg, Edvard",
     "composed": "1867",
@@ -1281,7 +1121,6 @@
   },
   {
     "title": "Violin Sonata in D Major, HWV 371 Mvts 1 & 2",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Handel, George Frideric",
     "composed": "1750",
@@ -1289,7 +1128,6 @@
   },
   {
     "title": "Sonata No. 4 in E minor for Piano and Violin, K.304",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1778",
@@ -1297,7 +1135,6 @@
   },
   {
     "title": "Sonata No. 6 in G major for Piano and Violin, K.301",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1778",
@@ -1305,7 +1142,6 @@
   },
   {
     "title": "Sonata in B-flat Major, K. 375",
-    "status": "learned",
     "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1781",
@@ -1313,7 +1149,6 @@
   },
   {
     "title": "Violin Sonata in B-flat major, K.454",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1784",
@@ -1321,7 +1156,6 @@
   },
   {
     "title": "Violin Sonata No. 2",
-    "status": "learned",
     "category": "Chamber Music / Sonatas",
     "composer": "Ravel, Maurice",
     "composed": "1927",
@@ -1329,7 +1163,6 @@
   },
   {
     "title": "Violin Sonata No. 1 in D major, D.384",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Schubert, Franz",
     "composed": "1816",
@@ -1337,7 +1170,6 @@
   },
   {
     "title": "Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')",
-    "status": "performed",
     "category": "Chamber Music / Sonatas",
     "composer": "Tartini, Giuseppe",
     "composed": "1799",
@@ -1345,7 +1177,6 @@
   },
   {
     "title": "Prelude a l'apres-midi d'un faune, L. 86",
-    "status": "learned",
     "category": "Chamber Music / Other",
     "composer": "Debussy, Claude",
     "composed": "1894",
@@ -1353,7 +1184,6 @@
   },
   {
     "title": "Symphony No. 4 in G Mvmt. IV arr. Schoenberg",
-    "status": "learned",
     "category": "Chamber Music / Other",
     "composer": "Mahler, Gustav",
     "composed": "1900",
@@ -1361,7 +1191,6 @@
   },
   {
     "title": "Symphony Concertante, Op.55",
-    "status": "performed",
     "category": "Chamber Music / Other",
     "composer": "Maurer, Ludwig Wilhelm",
     "composed": "1831",
@@ -1369,7 +1198,6 @@
   },
   {
     "title": "Kaiser (Emperor), Op. 437 arr. Schoenberg",
-    "status": "learned",
     "category": "Chamber Music / Other",
     "composer": "Strauss, Johann",
     "composed": "1889",
@@ -1377,7 +1205,6 @@
   },
   {
     "title": "6 Pieces for Orchestra",
-    "status": "learned",
     "category": "Chamber Music / Other",
     "composer": "Webern, Anton",
     "composed": "1928",

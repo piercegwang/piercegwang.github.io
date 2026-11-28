@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import NewsletterForm from "../components/NewsletterForm";
 import Prose from "../components/Prose";
 import { events, recordings, type Event } from "../data";
 import { formatEventDate, yearOf } from "../lib/format";
@@ -41,6 +42,7 @@ export default function Events() {
               </button>
             ))}
           </div>
+          <NewsletterForm className="mt-12 max-w-xl text-paper" />
         </div>
       </section>
 

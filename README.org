@@ -22,7 +22,7 @@ All content is in =content/=:
 
 - =events.org=: one headline per event. Properties: =CUSTOM_ID=, =START= (a timestamp with the local time), =TZ= (for example =America/New_York=), =VENUE=, =ORG=, =LINK=. The body is the description.
 - =media.org=: one headline per recording. Properties: =TYPE= (=video= or =audio=), =URL= (the YouTube link; the video ID is read from it), =COMPOSER=, =WORK=, =PERFORMERS=, =RECORDED= (a date), =EVENT= (an event =CUSTOM_ID=, for a link back), and tags for the genre filter. =FEATURED= puts it first. =NEEDS_REVIEW= marks details still to be confirmed.
-- =repertoire.org=: one headline per work. The TODO state is =LEARNED=, =WIP= or =PERFORMED=. Properties: =COMPOSER=, =COMPOSED=, =ARRANGEMENT=. The category is the headline's outline path (parent headings joined with " / ").
+- =repertoire.org=: one headline per work. Properties: =COMPOSER=, =COMPOSED=, =ARRANGEMENT=. The category is the headline's outline path (parent headings joined with " / "). The site no longer shows practice status, so the TODO keywords are not exported.
 - =bio.org= and =studio.org=: prose sections. Each section has a =CUSTOM_ID=.
 
 After editing, run =npm run export=. The exporter stops with an error if a required property is missing, if a =CUSTOM_ID= is repeated, if a timestamp can't be read, or if a recording's =EVENT= names an event that doesn't exist.
@@ -56,6 +56,10 @@ The full-resolution originals go in =photos/originals/=. That folder is gitignor
 ** Paganini data
 
 =src/data/paganini.json= is a copy of the original =violin/paganini/caprices.json=. It is maintained by hand, so edit that file directly and keep its shape the same as =PaganiniData= in =src/data/types.ts=.
+
+* Mailing list
+
+Concert announcements go out through Buttondown (username =quill7628=). The signup form is =src/components/NewsletterForm.tsx=, and it appears in the footer and on the events page. It posts straight to Buttondown, so no addresses are stored in this repository. The endpoint lives in =src/lib/newsletter.ts=. Announcements are sent by hand from the Buttondown dashboard.
 
 * Old URLs
 

@@ -182,11 +182,6 @@ Return (ISO-8601-WITH-OFFSET . EPOCH-FLOAT)."
     (when (or state composer composed arrangement)
       (let ((path (org-get-outline-path)))
         `((title . ,(org-get-heading t t t t))
-          (status . ,(pcase state
-                       ("PERFORMED" "performed")
-                       ("LEARNED" "learned")
-                       ("WIP" "wip")
-                       (_ "none")))
           (category . ,(string-join path " / "))
           ,@(and composer `((composer . ,composer)))
           ,@(and composed `((composed . ,composed)))

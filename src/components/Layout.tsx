@@ -1,4 +1,5 @@
 import { NavLink, Link, Outlet } from "react-router-dom";
+import NewsletterForm from "./NewsletterForm";
 
 const nav = [
   { to: "/events", label: "Events" },
@@ -44,6 +45,9 @@ export default function Layout() {
       </main>
 
       <footer className="border-t border-ink/15 bg-ink text-paper">
+        <div className="mx-auto grid max-w-6xl gap-10 px-6 pt-12 md:grid-cols-2">
+          <NewsletterForm className="text-paper" />
+        </div>
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-6 py-8 text-sm text-paper/70">
           <p>Pierce Wang, violin. New York.</p>
           <nav aria-label="Tools" className="flex flex-wrap gap-x-6 gap-y-2">
