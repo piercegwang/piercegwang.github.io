@@ -1,5 +1,24 @@
 [
   {
+    "id": "schumann-piano-trio-2",
+    "title": "Schumann: Piano Trio No. 2 in F major",
+    "type": "video",
+    "url": "https://youtu.be/-RuibffyLgY",
+    "youtubeId": "-RuibffyLgY",
+    "composer": "Schumann, Robert",
+    "work": "Piano Trio No. 2 in F major",
+    "performers": "Pierce Wang, violin; Tessa Nysetvoid, cello; Robert Levinger, piano",
+    "recorded": "2025-07-12",
+    "eventId": "2025-07-12-norfolk-trios",
+    "featured": true,
+    "needsReview": false,
+    "tags": [
+      "chamber",
+      "trio"
+    ],
+    "body": "<p>\nNorfolk Chamber Music Festival.</p>"
+  },
+  {
     "id": "faure-sonata-1",
     "title": "Fauré: Violin Sonata No. 1 in A major",
     "type": "video",
@@ -7,11 +26,11 @@
     "youtubeId": "nkDAhipnlGY",
     "composer": "Fauré, Gabriel",
     "work": "Violin Sonata No. 1 in A major",
-    "performers": "Pierce Wang, violin; pianist to confirm",
+    "performers": "Pierce Wang, violin; Grace Wong, piano",
     "recorded": "2024-10-16",
     "eventId": "2024-10-16-sonatenabend-246",
-    "featured": true,
-    "needsReview": true,
+    "featured": false,
+    "needsReview": false,
     "tags": [
       "sonata"
     ],
@@ -29,28 +48,9 @@
     "recorded": "2025-08-07",
     "eventId": "2025-08-07-norfolk-schubert",
     "featured": false,
-    "needsReview": true,
+    "needsReview": false,
     "tags": [
       "chamber"
-    ],
-    "body": "<p>\nNorfolk Chamber Music Festival.</p>"
-  },
-  {
-    "id": "schumann-piano-trio-2",
-    "title": "Schumann: Piano Trio No. 2 in F major",
-    "type": "video",
-    "url": "https://youtu.be/-RuibffyLgY",
-    "youtubeId": "-RuibffyLgY",
-    "composer": "Schumann, Robert",
-    "work": "Piano Trio No. 2 in F major",
-    "performers": "Pierce Wang, violin; Tessa Nysetvoid, cello; Robert Levinger, piano",
-    "recorded": "2025-07-12",
-    "eventId": "2025-07-12-norfolk-trios",
-    "featured": false,
-    "needsReview": true,
-    "tags": [
-      "chamber",
-      "trio"
     ],
     "body": "<p>\nNorfolk Chamber Music Festival.</p>"
   },
@@ -66,7 +66,7 @@
     "recorded": "2025-06-20",
     "eventId": "2025-06-20-perlman-beethoven-132",
     "featured": false,
-    "needsReview": true,
+    "needsReview": false,
     "tags": [
       "chamber",
       "quartet"

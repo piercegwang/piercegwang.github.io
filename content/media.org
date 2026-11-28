@@ -9,6 +9,21 @@
 #   NEEDS_REVIEW t while performers or dates are still unconfirmed. Remove once checked
 #   Headline tags are filters on /media (e.g. :sonata:, :chamber:)
 
+* Schumann: Piano Trio No. 2 in F major                              :chamber:trio:
+:PROPERTIES:
+:CUSTOM_ID: schumann-piano-trio-2
+:TYPE: video
+:URL: https://youtu.be/-RuibffyLgY
+:COMPOSER: Schumann, Robert
+:WORK: Piano Trio No. 2 in F major
+:PERFORMERS: Pierce Wang, violin; Tessa Nysetvoid, cello; Robert Levinger, piano
+:RECORDED: <2025-07-12>
+:EVENT: 2025-07-12-norfolk-trios
+:FEATURED: t
+:NEEDS_REVIEW: nil
+:END:
+Norfolk Chamber Music Festival.
+
 * Fauré: Violin Sonata No. 1 in A major                              :sonata:
 :PROPERTIES:
 :CUSTOM_ID: faure-sonata-1
@@ -16,11 +31,10 @@
 :URL: https://www.youtube.com/watch?v=nkDAhipnlGY
 :COMPOSER: Fauré, Gabriel
 :WORK: Violin Sonata No. 1 in A major
-:PERFORMERS: Pierce Wang, violin; pianist to confirm
+:PERFORMERS: Pierce Wang, violin; Grace Wong, piano
 :RECORDED: <2024-10-16>
 :EVENT: 2024-10-16-sonatenabend-246
-:FEATURED: t
-:NEEDS_REVIEW: t
+:NEEDS_REVIEW: nil
 :END:
 Sonatenabend CCXLVI.
 
@@ -34,21 +48,7 @@ Sonatenabend CCXLVI.
 :PERFORMERS: Pierce Wang and Vibha Jankiraman, violin; Davin Mar, viola; Kyle Pinzon and Tessa Nysetvoid, cello
 :RECORDED: <2025-08-07>
 :EVENT: 2025-08-07-norfolk-schubert
-:NEEDS_REVIEW: t
-:END:
-Norfolk Chamber Music Festival.
-
-* Schumann: Piano Trio No. 2 in F major                              :chamber:trio:
-:PROPERTIES:
-:CUSTOM_ID: schumann-piano-trio-2
-:TYPE: video
-:URL: https://youtu.be/-RuibffyLgY
-:COMPOSER: Schumann, Robert
-:WORK: Piano Trio No. 2 in F major
-:PERFORMERS: Pierce Wang, violin; Tessa Nysetvoid, cello; Robert Levinger, piano
-:RECORDED: <2025-07-12>
-:EVENT: 2025-07-12-norfolk-trios
-:NEEDS_REVIEW: t
+:NEEDS_REVIEW: nil
 :END:
 Norfolk Chamber Music Festival.
 
@@ -62,6 +62,6 @@ Norfolk Chamber Music Festival.
 :PERFORMERS: Pierce Wang and Esme Arias-Kim, violin; Sam Rosenthal, viola; Catherine Yates, cello
 :RECORDED: <2025-06-20>
 :EVENT: 2025-06-20-perlman-beethoven-132
-:NEEDS_REVIEW: t
+:NEEDS_REVIEW: nil
 :END:
 Perlman Music Program.

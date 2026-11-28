@@ -1,13 +1,15 @@
 import { Link } from "react-router-dom";
 import Photo from "../components/Photo";
-import Prose from "../components/Prose";
 import { biography, events, recordings } from "../data";
 import { formatEventDate } from "../lib/format";
 import { thumbnailUrl } from "../lib/youtube";
 
+/** How much of the biography to show on the home page, in words. Cut at a sentence boundary. */
+const HOME_BIO_WORDS = 70;
+
 export default function Home() {
   const featured = recordings.find((r) => r.featured) ?? recordings[0];
-  const lead = biography.sections[0]?.body ?? null;
+  const lead = biography.sections[0]?.body ? excerpt(biography.sections[0].body, HOME_BIO_WORDS) : null;
   const recent = events.slice(0, 3);
 
   return (
@@ -56,7 +58,7 @@ export default function Home() {
       {/* Lead paragraph from the biography, set large on paper. */}
       <section className="bg-paper">
         <div className="mx-auto max-w-4xl px-6 py-20">
-          <Prose html={lead} className="font-display text-2xl leading-snug md:text-3xl" />
+          {lead && <p className="font-display text-2xl leading-snug md:text-3xl">{lead}</p>}
           <Link to="/biography" className="mt-8 inline-block font-semibold underline underline-offset-8 hover:text-red">
             Read the biography
           </Link>
@@ -123,4 +125,31 @@ export default function Home() {
       </section>
     </>
   );
+}
+
+/**
+ * Plain-text excerpt of exported Org HTML, cut at the last sentence that fits in `maxWords`.
+ * Always keeps at least one sentence, so a long opening sentence is not dropped.
+ */
+function excerpt(html: string, maxWords: number): string {
+  const text = html
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const sentences = text.split(/(?<=[.!?])\s+/).filter(Boolean);
+  const chosen: string[] = [];
+  let words = 0;
+  for (const sentence of sentences) {
+    const count = sentence.split(/\s+/).filter(Boolean).length;
+    if (chosen.length > 0 && words + count > maxWords) break;
+    chosen.push(sentence);
+    words += count;
+  }
+  return chosen.join(" ");
 }
