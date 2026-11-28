@@ -3,6 +3,7 @@
 export interface EventDateParts {
   weekday: string;
   day: string;
+  month: string;
   monthYear: string;
   time: string;
 }
@@ -14,6 +15,7 @@ export function formatEventDate(iso: string, timeZone: string): EventDateParts {
   return {
     weekday: part({ weekday: "long" }),
     day: part({ day: "numeric" }),
+    month: part({ month: "long" }),
     monthYear: part({ month: "long", year: "numeric" }),
     time: part({ hour: "numeric", minute: "2-digit", timeZoneName: "short" }),
   };

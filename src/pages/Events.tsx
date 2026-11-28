@@ -97,7 +97,8 @@ function EventEntry({ event }: { event: Event }) {
     <li id={event.id} className="scroll-mt-28 grid gap-4 border-t border-teal/30 py-10 md:grid-cols-[11rem_1fr]">
       <div>
         <p className="font-display text-5xl text-teal">{d.day}</p>
-        <p className="mt-1 text-sm font-semibold uppercase tracking-widest text-teal">{d.weekday}</p>
+        <p className="mt-1 text-sm font-semibold uppercase tracking-widest text-teal">{d.month}</p>
+        <p className="text-sm font-semibold uppercase tracking-widest text-teal">{d.weekday}</p>
         <p className="text-sm text-ink/70">{d.time}</p>
       </div>
       <div>
