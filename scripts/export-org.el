@@ -180,12 +180,10 @@ Return (ISO-8601-WITH-OFFSET . EPOCH-FLOAT)."
         (composed (pgw--prop "COMPOSED"))
         (arrangement (pgw--prop "ARRANGEMENT")))
     (when (or state composer composed arrangement)
-      (let ((path (org-get-outline-path)))
-        `((title . ,(org-get-heading t t t t))
-          (category . ,(string-join path " / "))
-          ,@(and composer `((composer . ,composer)))
-          ,@(and composed `((composed . ,composed)))
-          ,@(and arrangement `((arrangement . ,arrangement))))))))
+      `((title . ,(org-get-heading t t t t))
+        ,@(and composer `((composer . ,composer)))
+        ,@(and composed `((composed . ,composed)))
+        ,@(and arrangement `((arrangement . ,arrangement)))))))
 
 (defun pgw--repertoire ()
   (let ((items

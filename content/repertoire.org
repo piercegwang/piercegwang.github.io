@@ -7,1235 +7,1141 @@
 #   LEARNED   = learned but not performed (was a box)
 #   WIP       = work in progress (was a dash)
 
-* Violin Solo
-
-** PERFORMED Partita No. 1 in B Minor, BWV 1002
+* PERFORMED Partita No. 1 in B Minor, BWV 1002
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1720
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Partita No. 2 in D Minor, BWV 1004
+* PERFORMED Partita No. 2 in D Minor, BWV 1004
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1720
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Partita No. 3 in E major, BWV 1006
+* PERFORMED Partita No. 3 in E major, BWV 1006
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1720
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata No. 1 in G minor, BWV 1001
+* PERFORMED Sonata No. 1 in G minor, BWV 1001
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1720
 :ARRANGEMENT: Violin Solo
 :END:
 
-** LEARNED Sonata No. 2 in A minor, BWV 1003
+* LEARNED Sonata No. 2 in A minor, BWV 1003
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1720
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata No. 3 in C major, BWV 1005
+* PERFORMED Sonata No. 3 in C major, BWV 1005
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1720
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Una Limosna Por el Amore de Dios
+* PERFORMED Una Limosna Por el Amore de Dios
 :PROPERTIES:
 :COMPOSER: Barrios, Augustín
 :COMPOSED: 1944
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED The Red Violin Caprices
+* PERFORMED The Red Violin Caprices
 :PROPERTIES:
 :COMPOSER: Corigliano, John
 :COMPOSED: 1999
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Grand Caprice on Schubert's 'Der Erlkönig, D.328', Op. 26
+* PERFORMED Grand Caprice on Schubert's 'Der Erlkönig, D.328', Op. 26
 :PROPERTIES:
 :COMPOSER: Ernst, Heinrich Wilhelm
 :COMPOSED: 1854
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED The Last Rose of Summer, Polyphonic Study No. 6
+* PERFORMED The Last Rose of Summer, Polyphonic Study No. 6
 :PROPERTIES:
 :COMPOSER: Ernst, Heinrich Wilhelm
 :COMPOSED: 1864
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Brahms Violin Concerto Cadenza
+* PERFORMED Brahms Violin Concerto Cadenza
 :PROPERTIES:
 :COMPOSER: Heifetz, Jascha
 :COMPOSED: 1940
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Recitativo und Scherzo-Caprice, Op.6
+* PERFORMED Recitativo und Scherzo-Caprice, Op.6
 :PROPERTIES:
 :COMPOSER: Kreisler, Fritz
 :COMPOSED: 1911
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Fiddle Dance Suite: 1. Sidestep Reel
+* PERFORMED Fiddle Dance Suite: 1. Sidestep Reel
 :PROPERTIES:
 :COMPOSER: Marsalis, Wynton
 :COMPOSED: 2018
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Perpetuum Mobile
+* PERFORMED Perpetuum Mobile
 :PROPERTIES:
 :COMPOSER: Novacek, Ottokar
 :COMPOSED: 1895
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 01
+* PERFORMED Caprice for solo violin, Op. 1 No. 01
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 02
+* PERFORMED Caprice for solo violin, Op. 1 No. 02
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 03
+* PERFORMED Caprice for solo violin, Op. 1 No. 03
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 04
+* PERFORMED Caprice for solo violin, Op. 1 No. 04
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 05
+* PERFORMED Caprice for solo violin, Op. 1 No. 05
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 06
+* PERFORMED Caprice for solo violin, Op. 1 No. 06
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 07
+* PERFORMED Caprice for solo violin, Op. 1 No. 07
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 08
+* PERFORMED Caprice for solo violin, Op. 1 No. 08
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 09
+* PERFORMED Caprice for solo violin, Op. 1 No. 09
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 10
+* PERFORMED Caprice for solo violin, Op. 1 No. 10
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 11
+* PERFORMED Caprice for solo violin, Op. 1 No. 11
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 12
+* PERFORMED Caprice for solo violin, Op. 1 No. 12
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 13
+* PERFORMED Caprice for solo violin, Op. 1 No. 13
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 14
+* PERFORMED Caprice for solo violin, Op. 1 No. 14
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 15
+* PERFORMED Caprice for solo violin, Op. 1 No. 15
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 16
+* PERFORMED Caprice for solo violin, Op. 1 No. 16
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 17
+* PERFORMED Caprice for solo violin, Op. 1 No. 17
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 18
+* PERFORMED Caprice for solo violin, Op. 1 No. 18
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 19
+* PERFORMED Caprice for solo violin, Op. 1 No. 19
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 20
+* PERFORMED Caprice for solo violin, Op. 1 No. 20
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 21
+* PERFORMED Caprice for solo violin, Op. 1 No. 21
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 22
+* PERFORMED Caprice for solo violin, Op. 1 No. 22
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 23
+* PERFORMED Caprice for solo violin, Op. 1 No. 23
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Caprice for solo violin, Op. 1 No. 24
+* PERFORMED Caprice for solo violin, Op. 1 No. 24
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1817
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Violin Sonata No. 12 in E minor, Op. 3
+* PERFORMED Violin Sonata No. 12 in E minor, Op. 3
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1819
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Visions: III. Lament for Jerusalem
+* PERFORMED Visions: III. Lament for Jerusalem
 :PROPERTIES:
 :COMPOSER: Rutter, John
 :COMPOSED: 2016
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED L'arte del arco ("The Art of Bowing")
+* PERFORMED L'arte del arco ("The Art of Bowing")
 :PROPERTIES:
 :COMPOSER: Tartini, Giuseppe
 :COMPOSED: 1798
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Chaconne, in G minor
+* PERFORMED Chaconne, in G minor
 :PROPERTIES:
 :COMPOSER: Vitali, Tomaso Antonio
 :COMPOSED: 1745
 :ARRANGEMENT: Violin Solo
 :END:
 
-** LEARNED Légende, Op. 17
+* LEARNED Légende, Op. 17
 :PROPERTIES:
 :COMPOSER: Wieniawski, Henri
 :COMPOSED: 1859
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Etudes-Caprices Op. 18, No. 4 in A minor
+* PERFORMED Etudes-Caprices Op. 18, No. 4 in A minor
 :PROPERTIES:
 :COMPOSER: Wieniawski, Henri
 :COMPOSED: 1862
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Etudes-Caprices Op. 18, No. 5 in E major
+* PERFORMED Etudes-Caprices Op. 18, No. 5 in E major
 :PROPERTIES:
 :COMPOSER: Wieniawski, Henri
 :COMPOSED: 1862
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata for Solo Violin, Op. 27 No. 1 'Joseph Szigeti'
+* PERFORMED Sonata for Solo Violin, Op. 27 No. 1 'Joseph Szigeti'
 :PROPERTIES:
 :COMPOSER: Ysaÿe, Eugène
 :COMPOSED: 1923
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata for Solo Violin, Op. 27, No. 2 'Jacques Thibaud'
+* PERFORMED Sonata for Solo Violin, Op. 27, No. 2 'Jacques Thibaud'
 :PROPERTIES:
 :COMPOSER: Ysaÿe, Eugène
 :COMPOSED: 1923
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata for Solo Violin, Op. 27, No. 3 "Ballade"
+* PERFORMED Sonata for Solo Violin, Op. 27, No. 3 "Ballade"
 :PROPERTIES:
 :COMPOSER: Ysaÿe, Eugène
 :COMPOSED: 1923
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata for Solo Violin, Op. 27, No. 4 'Fritz Kreisler'
+* PERFORMED Sonata for Solo Violin, Op. 27, No. 4 'Fritz Kreisler'
 :PROPERTIES:
 :COMPOSER: Ysaÿe, Eugène
 :COMPOSED: 1923
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata for Solo Violin, Op. 27, No. 5 'Mathieu Crickboom'
+* PERFORMED Sonata for Solo Violin, Op. 27, No. 5 'Mathieu Crickboom'
 :PROPERTIES:
 :COMPOSER: Ysaÿe, Eugène
 :COMPOSED: 1923
 :ARRANGEMENT: Violin Solo
 :END:
 
-** PERFORMED Sonata for Solo Violin, Op. 27, No. 6 'Manuel Quiroga'
+* PERFORMED Sonata for Solo Violin, Op. 27, No. 6 'Manuel Quiroga'
 :PROPERTIES:
 :COMPOSER: Ysaÿe, Eugène
 :COMPOSED: 1923
 :ARRANGEMENT: Violin Solo
 :END:
 
-* Exercises/Caprices
-
-** LEARNED The Dounis Fundamental Trill Studies
+* LEARNED The Dounis Fundamental Trill Studies
 :PROPERTIES:
 :COMPOSER: Dounis, Demetrius Constantine
 :COMPOSED: 1925
 :ARRANGEMENT: Solo Exercise
 :END:
 
-** LEARNED The Dounis Violin Player's Daily Dozen
+* LEARNED The Dounis Violin Player's Daily Dozen
 :PROPERTIES:
 :COMPOSER: Dounis, Demetrius Constantine
 :COMPOSED: 1925
 :ARRANGEMENT: Solo Exercise
 :END:
 
-** PERFORMED Das Skalensystem (Scale)
+* PERFORMED Das Skalensystem (Scale)
 :PROPERTIES:
 :COMPOSER: Flesch, Carl
 :COMPOSED: 1926
 :ARRANGEMENT: Solo Exercise
 :END:
 
-** WIP Études ou caprices
+* WIP Études ou caprices
 :PROPERTIES:
 :COMPOSER: Kreutzer, Rodolphe
 :COMPOSED: 1805
 :ARRANGEMENT: Solo Exercise
 :END:
 
-** WIP 24 Caprices for Solo Violin, Op.22
+* WIP 24 Caprices for Solo Violin, Op.22
 :PROPERTIES:
 :COMPOSER: Rode, Pierre
 :COMPOSED: 1819
 :ARRANGEMENT: Solo Exercise
 :END:
 
-* Violin and Piano
-
-** LEARNED Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015
+* LEARNED Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1723
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Romanian Folk Dances, Sz.56
+* PERFORMED Romanian Folk Dances, Sz.56
 :PROPERTIES:
 :COMPOSER: Bartók, Béla
 :COMPOSED: 1915
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Scherzo fantastique, Op.25 "La ronde des Lutins"
+* PERFORMED Scherzo fantastique, Op.25 "La ronde des Lutins"
 :PROPERTIES:
 :COMPOSER: Bazzini, Antonio
 :COMPOSED: 1853
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Romance, Op. 23
+* PERFORMED Romance, Op. 23
 :PROPERTIES:
 :COMPOSER: Beach, Amy
 :COMPOSED: 1893
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1
+* PERFORMED Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1798
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata No.7, Op.30 No.2 in C minor
+* PERFORMED Violin Sonata No.7, Op.30 No.2 in C minor
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1802
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata No.1, Op.78
+* PERFORMED Violin Sonata No.1, Op.78
 :PROPERTIES:
 :COMPOSER: Brahms, Johannes
 :COMPOSED: 1879
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** LEARNED Violin Sonata No.2, Op.100
+* LEARNED Violin Sonata No.2, Op.100
 :PROPERTIES:
 :COMPOSER: Brahms, Johannes
 :COMPOSED: 1886
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Sicilienne
+* PERFORMED Sicilienne
 :PROPERTIES:
 :COMPOSER: Dushkin, Samuel
 :COMPOSED: 1924
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Romantic Pieces, Op. 75, Nos. 1 & 2
+* PERFORMED Romantic Pieces, Op. 75, Nos. 1 & 2
 :PROPERTIES:
 :COMPOSER: Dvořák, Antonín
 :COMPOSED: 1887
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Salut d'Amour
+* PERFORMED Salut d'Amour
 :PROPERTIES:
 :COMPOSER: Elgar, Edvard
 :COMPOSED: 1888
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata No. 1 in A major, Op. 13
+* PERFORMED Violin Sonata No. 1 in A major, Op. 13
 :PROPERTIES:
 :COMPOSER: Fauré, Gabriel
 :COMPOSED: 1876
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Por Una Cabeza / Tango (arr. John Williams)
+* PERFORMED Por Una Cabeza / Tango (arr. John Williams)
 :PROPERTIES:
 :COMPOSER: Gardel, Carlos
 :COMPOSED: 2009
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Melodie ("Dance of the Blessed Spirits"), Orfeo ed Euridice
+* PERFORMED Melodie ("Dance of the Blessed Spirits"), Orfeo ed Euridice
 :PROPERTIES:
 :COMPOSER: Gluck, Christoph Willibald
 :COMPOSED: 1762
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace
+* PERFORMED Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace
 :PROPERTIES:
 :COMPOSER: Grieg, Edvard
 :COMPOSED: 1867
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata in D Major, HWV 371 Mvts 1 & 2
+* PERFORMED Violin Sonata in D Major, HWV 371 Mvts 1 & 2
 :PROPERTIES:
 :COMPOSER: Handel, George Frideric
 :COMPOSED: 1750
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Allegro Brillante, Op. 19
+* PERFORMED Allegro Brillante, Op. 19
 :PROPERTIES:
 :COMPOSER: Have, William ten
 :COMPOSED: 1885
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Caprice
+* PERFORMED Caprice
 :PROPERTIES:
 :COMPOSER: Kissine, Victor
 :COMPOSED: 2011
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Sicilienne and Rigoudan
+* PERFORMED Sicilienne and Rigoudan
 :PROPERTIES:
 :COMPOSER: Kreisler, Fritz
 :COMPOSED: 1910
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Tambourin Chinois, Op. 3
+* PERFORMED Tambourin Chinois, Op. 3
 :PROPERTIES:
 :COMPOSER: Kreisler, Fritz
 :COMPOSED: 1910
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** WIP 4 Morceaux, Op.82
+* WIP 4 Morceaux, Op.82
 :PROPERTIES:
 :COMPOSER: Moszkowski, Moritz
 :COMPOSED: 1909
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** LEARNED Serenade No. 7 in D major, K. 250, "Haffner": IV. Rondo (arr. Kreisler)
+* LEARNED Serenade No. 7 in D major, K. 250, "Haffner": IV. Rondo (arr. Kreisler)
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1779
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED The Witches' Dance (arr. F. Kreisler)
+* PERFORMED The Witches' Dance (arr. F. Kreisler)
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1813
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Variations on 'I palpiti', Op.13
+* PERFORMED Variations on 'I palpiti', Op.13
 :PROPERTIES:
 :COMPOSER: Paganini, Niccolò
 :COMPOSED: 1828
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Danse Macabre, Op.40
+* PERFORMED Danse Macabre, Op.40
 :PROPERTIES:
 :COMPOSER: Saint-Saëns, Camille
 :COMPOSED: 1874
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** LEARNED Spanish Dances, Op.23 "Zapateado"
+* LEARNED Spanish Dances, Op.23 "Zapateado"
 :PROPERTIES:
 :COMPOSER: Sarasate, Pablo de
 :COMPOSED: 1880
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Introduction et Tarantelle, Op. 43
+* PERFORMED Introduction et Tarantelle, Op. 43
 :PROPERTIES:
 :COMPOSER: Sarasate, Pablo de
 :COMPOSED: 1899
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata No. 1 in D major, D.384
+* PERFORMED Violin Sonata No. 1 in D major, D.384
 :PROPERTIES:
 :COMPOSER: Schubert, Franz
 :COMPOSED: 1816
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Suite Italienne (I-IV)
+* PERFORMED Suite Italienne (I-IV)
 :PROPERTIES:
 :COMPOSER: Stravinsky, Igor
 :COMPOSED: 1920
 :ARRANGEMENT: Violin and Piano
 :END:
 
-** PERFORMED Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')
+* PERFORMED Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')
 :PROPERTIES:
 :COMPOSER: Tartini, Giuseppe
 :COMPOSED: 1799
 :ARRANGEMENT: Violin and Piano
 :END:
 
-* Concertos & Works with Orchestra
-
-** PERFORMED Violin Concerto No. 1 in A minor
+* PERFORMED Violin Concerto No. 1 in A minor
 :PROPERTIES:
 :COMPOSER: Accolay, Jean-Baptiste
 :COMPOSED: 1868
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Concerto for Violin & Orchestra (2005)
+* PERFORMED Concerto for Violin & Orchestra (2005)
 :PROPERTIES:
 :COMPOSER: Actor, Lee
 :COMPOSED: 2005
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 2 in E major, BWV 1042
+* PERFORMED Violin Concerto No. 2 in E major, BWV 1042
 :PROPERTIES:
 :COMPOSER: Bach, Johann Sebastian
 :COMPOSED: 1718
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** WIP Violin Concerto, Op. 14
+* WIP Violin Concerto, Op. 14
 :PROPERTIES:
 :COMPOSER: Barber, Samuel
 :COMPOSED: 1939
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** WIP Bartok Violin Concerto No. 2
+* WIP Bartok Violin Concerto No. 2
 :PROPERTIES:
 :COMPOSER: Bartók, Béla
 :COMPOSED: 1938
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto, Op.77
+* PERFORMED Violin Concerto, Op.77
 :PROPERTIES:
 :COMPOSER: Brahms, Johannes
 :COMPOSED: 1878
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 1 in G minor, Op. 26
+* PERFORMED Violin Concerto No. 1 in G minor, Op. 26
 :PROPERTIES:
 :COMPOSER: Bruch, Max
 :COMPOSED: 1866
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** WIP Violin Concerto, Op. 53
+* WIP Violin Concerto, Op. 53
 :PROPERTIES:
 :COMPOSER: Dvořák, Antonin
 :COMPOSED: 1879
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Ballade for Violin and Orchestra, Op. 4, in A major
+* PERFORMED Ballade for Violin and Orchestra, Op. 4, in A major
 :PROPERTIES:
 :COMPOSER: Enescu, George
 :COMPOSED: 1895
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Butterfly Lovers' Violin Concerto (梁祝小提琴协奏曲)
+* PERFORMED Butterfly Lovers' Violin Concerto (梁祝小提琴协奏曲)
 :PROPERTIES:
 :COMPOSER: Gang, Chen (陈钢) and Zhanhao, He (何占豪)
 :COMPOSED: 1959
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** WIP Violin Concerto, Op. 82
+* WIP Violin Concerto, Op. 82
 :PROPERTIES:
 :COMPOSER: Glazunov, Aleksandr
 :COMPOSED: 1904
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto in C Major, Op. 48
+* PERFORMED Violin Concerto in C Major, Op. 48
 :PROPERTIES:
 :COMPOSER: Kabalevsky, Dmitry
 :COMPOSED: 1948
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto in E Minor
+* PERFORMED Violin Concerto in E Minor
 :PROPERTIES:
 :COMPOSER: Konyus (Conus), Yuly
 :COMPOSED: 1896
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** LEARNED Violin Concerto, Op. 64
+* LEARNED Violin Concerto, Op. 64
 :PROPERTIES:
 :COMPOSER: Mendelssohn, Felix
 :COMPOSED: 1844
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 3 in G major, K.216
+* PERFORMED Violin Concerto No. 3 in G major, K.216
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1775
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 4 in D major, K.218
+* PERFORMED Violin Concerto No. 4 in D major, K.218
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1775
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 5 in A major, K. 219
+* PERFORMED Violin Concerto No. 5 in A major, K. 219
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1775
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 1 in D Major, Op. 19
+* PERFORMED Violin Concerto No. 1 in D Major, Op. 19
 :PROPERTIES:
 :COMPOSER: Prokofiev, Sergei
 :COMPOSED: 1917
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Concert Fantasia on Russian Themes, Op.33
+* PERFORMED Concert Fantasia on Russian Themes, Op.33
 :PROPERTIES:
 :COMPOSER: Rimsky-Korsakov, Nikolay
 :COMPOSED: 1887
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** LEARNED Zigeunerweisen
+* LEARNED Zigeunerweisen
 :PROPERTIES:
 :COMPOSER: Sarasate, Pablo de
 :COMPOSED: 1878
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED The Carmen Fantasy, Op. 25
+* PERFORMED The Carmen Fantasy, Op. 25
 :PROPERTIES:
 :COMPOSER: Sarasate, Pablo de
 :COMPOSED: 1882
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** LEARNED Violin Concerto No. 1
+* LEARNED Violin Concerto No. 1
 :PROPERTIES:
 :COMPOSER: Shostakovich, Dmitri
 :COMPOSED: 1803
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto in D minor, Op. 47
+* PERFORMED Violin Concerto in D minor, Op. 47
 :PROPERTIES:
 :COMPOSER: Sibelius, Jean
 :COMPOSED: 1904
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Meditation, from Souvenir d'un lieu cher (“Memory of a Dear Place”), Op. 42, No. 1
+* PERFORMED Meditation, from Souvenir d'un lieu cher (“Memory of a Dear Place”), Op. 42, No. 1
 :PROPERTIES:
 :COMPOSER: Tchaikovsky, Pyotr Ilyich
 :COMPOSED: 1878
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** LEARNED Violin Concerto in D major, Op. 35
+* LEARNED Violin Concerto in D major, Op. 35
 :PROPERTIES:
 :COMPOSER: Tchaikovsky, Pyotr Ilyich
 :COMPOSED: 1878
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Concerto No.1 in E major, Op.8, RV 269, "La primavera" (Spring)
+* PERFORMED Concerto No.1 in E major, Op.8, RV 269, "La primavera" (Spring)
 :PROPERTIES:
 :COMPOSER: Vivaldi, Antonio
 :COMPOSED: 1723
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto in F minor, RV 297 'L'inverno' ("Winter")
+* PERFORMED Violin Concerto in F minor, RV 297 'L'inverno' ("Winter")
 :PROPERTIES:
 :COMPOSER: Vivaldi, Antonio
 :COMPOSED: 1723
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto in B minor
+* PERFORMED Violin Concerto in B minor
 :PROPERTIES:
 :COMPOSER: Walton, William
 :COMPOSED: 1939
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED "Carmen" Fantasy for Violin and Orchestra
+* PERFORMED "Carmen" Fantasy for Violin and Orchestra
 :PROPERTIES:
 :COMPOSER: Waxman, Franz
 :COMPOSED: 1946
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** PERFORMED Violin Concerto No. 1, Op. 14
+* PERFORMED Violin Concerto No. 1, Op. 14
 :PROPERTIES:
 :COMPOSER: Wieniawski, Henri
 :COMPOSED: 1852
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-** LEARNED Violin Concerto No. 2, Op. 22
+* LEARNED Violin Concerto No. 2, Op. 22
 :PROPERTIES:
 :COMPOSER: Wieniawski, Henri
 :COMPOSED: 1862
 :ARRANGEMENT: Concertos & Works with Orchestra
 :END:
 
-* Chamber Music
-
-** String Quartet
-
-*** PERFORMED String Quartet No.2, Op.18 No.2
+* PERFORMED String Quartet No.2, Op.18 No.2
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1800
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No.5, Op.18 No.5
+* PERFORMED String Quartet No.5, Op.18 No.5
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1800
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 10, Op. 74
+* PERFORMED String Quartet No. 10, Op. 74
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1809
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 15 in A minor, Op. 132
+* PERFORMED String Quartet No. 15 in A minor, Op. 132
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1825
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 14 in C# minor, Op. 131
+* PERFORMED String Quartet No. 14 in C# minor, Op. 131
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1826
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 4 "United Quartet"
+* PERFORMED String Quartet No. 4 "United Quartet"
 :PROPERTIES:
 :COMPOSER: Cowell, Henry
 :COMPOSED: 1936
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 13
+* PERFORMED String Quartet No. 13
 :PROPERTIES:
 :COMPOSER: Dvořák, Antonín
 :COMPOSED: 1895
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet Op. 20 No. 5 in F minor
+* PERFORMED String Quartet Op. 20 No. 5 in F minor
 :PROPERTIES:
 :COMPOSER: Haydn, Joseph
 :COMPOSED: 1772
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 103, Op. 76 "Emperor Quartet"
+* PERFORMED String Quartet No. 103, Op. 76 "Emperor Quartet"
 :PROPERTIES:
 :COMPOSER: Haydn, Joseph
 :COMPOSED: 1797
 :ARRANGEMENT: String Quartet
 :END:
 
-*** WIP String Quartet Op. 76 No. 6
+* WIP String Quartet Op. 76 No. 6
 :PROPERTIES:
 :COMPOSER: Haydn, Joseph
 :COMPOSED: 1797
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED Psycho Suite
+* PERFORMED Psycho Suite
 :PROPERTIES:
 :COMPOSER: Herrmann, Bernard
 :COMPOSED: 1960
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No.2 'Listy důvěrné'
+* PERFORMED String Quartet No.2 'Listy důvěrné'
 :PROPERTIES:
 :COMPOSER: Janáček, Leoš
 :COMPOSED: 1928
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 19 in C major, K. 465 "Dissonance"
+* PERFORMED String Quartet No. 19 in C major, K. 465 "Dissonance"
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1785
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 20 in D, K.499 "Hoffmeister": IV. Allegro
+* PERFORMED String Quartet No. 20 in D, K.499 "Hoffmeister": IV. Allegro
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1786
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No.23 in F major, K.590
+* PERFORMED String Quartet No.23 in F major, K.590
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1790
 :ARRANGEMENT: String Quartet
 :END:
 
-*** LEARNED String Quartet No. 13, D 804 "Rosamunde"
+* LEARNED String Quartet No. 13, D 804 "Rosamunde"
 :PROPERTIES:
 :COMPOSER: Schubert, Franz
 :COMPOSED: 1824
 :ARRANGEMENT: String Quartet
 :END:
 
-*** PERFORMED String Quartet No. 14 in D minor, D. 810 "Death and the Maiden"
+* PERFORMED String Quartet No. 14 in D minor, D. 810 "Death and the Maiden"
 :PROPERTIES:
 :COMPOSER: Schubert, Franz
 :COMPOSED: 1824
 :ARRANGEMENT: String Quartet
 :END:
 
-** Piano Trio
-
-*** PERFORMED Piano Trio No. 1 in D minor, Op. 32
+* PERFORMED Piano Trio No. 1 in D minor, Op. 32
 :PROPERTIES:
 :COMPOSER: Arensky, Anton
 :COMPOSED: 1894
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio in C Minor, Op. 1, No. 3
+* PERFORMED Piano Trio in C Minor, Op. 1, No. 3
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1795
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio in E-flat Major, Op. 1, No. 1
+* PERFORMED Piano Trio in E-flat Major, Op. 1, No. 1
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1795
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio No. 2 in C Major, Op. 87
+* PERFORMED Piano Trio No. 2 in C Major, Op. 87
 :PROPERTIES:
 :COMPOSER: Brahms, Johannes
 :COMPOSED: 1882
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio No. 4 in E minor, Op. 90, B. 166 "Dumky"
+* PERFORMED Piano Trio No. 4 in E minor, Op. 90, B. 166 "Dumky"
 :PROPERTIES:
 :COMPOSER: Dvořák, Antonin
 :COMPOSED: 1891
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio No. 1 in D Minor, Op. 49
+* PERFORMED Piano Trio No. 1 in D Minor, Op. 49
 :PROPERTIES:
 :COMPOSER: Mendelssohn, Felix
 :COMPOSED: 1839
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Primavera porteña (Spring) Arr. Piano Trio
+* PERFORMED Primavera porteña (Spring) Arr. Piano Trio
 :PROPERTIES:
 :COMPOSER: Piazzolla, Astor
 :COMPOSED: 1970
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio No. 2 in F major, Op. 80
+* PERFORMED Piano Trio No. 2 in F major, Op. 80
 :PROPERTIES:
 :COMPOSER: Schumann, Robert
 :COMPOSED: 1847
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** WIP Piano Trio No. 3 in G minor
+* WIP Piano Trio No. 3 in G minor
 :PROPERTIES:
 :COMPOSER: Schumann, Robert
 :COMPOSED: 1851
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio No. 1, Op. 8, in C minor
+* PERFORMED Piano Trio No. 1, Op. 8, in C minor
 :PROPERTIES:
 :COMPOSER: Shostakovich, Dmitri
 :COMPOSED: 1923
 :ARRANGEMENT: Piano Trio
 :END:
 
-*** PERFORMED Piano Trio No. 2 in E minor, Op. 67
+* PERFORMED Piano Trio No. 2 in E minor, Op. 67
 :PROPERTIES:
 :COMPOSER: Shostakovich, Dmitri
 :COMPOSED: 1944
 :ARRANGEMENT: Piano Trio
 :END:
 
-** Piano Quintet
-
-*** PERFORMED Piano Quintet, Op. 34 (Mvmt. I)
+* PERFORMED Piano Quintet, Op. 34 (Mvmt. I)
 :PROPERTIES:
 :COMPOSER: Brahms, Johannes
 :COMPOSED: 1865
 :ARRANGEMENT: Piano Quintet
 :END:
 
-*** PERFORMED Piano Quintet in A major, Op. 81
+* PERFORMED Piano Quintet in A major, Op. 81
 :PROPERTIES:
 :COMPOSER: Dvořák, Antonin
 :COMPOSED: 1887
 :ARRANGEMENT: Piano Quintet
 :END:
 
-*** PERFORMED Piano Quintet in G minor, Op. 57 (Mvmt. I)
+* PERFORMED Piano Quintet in G minor, Op. 57 (Mvmt. I)
 :PROPERTIES:
 :COMPOSER: Shostakovich, Dmitri
 :COMPOSED: 1940
 :ARRANGEMENT: Piano Quintet
 :END:
 
-** String Quintet
-
-*** PERFORMED String Quintet No.2, Op.87
+* PERFORMED String Quintet No.2, Op.87
 :PROPERTIES:
 :COMPOSER: Mendelssohn, Felix
 :COMPOSED: 1845
 :ARRANGEMENT: String Quintet
 :END:
 
-*** PERFORMED String Quintet, D.956
+* PERFORMED String Quintet, D.956
 :PROPERTIES:
 :COMPOSER: Schubert, Franz
 :COMPOSED: 1828
 :ARRANGEMENT: String Quintet
 :END:
 
-** String Sextet
-
-*** PERFORMED String Sextet No. 1 in B-flat major Op. 18
+* PERFORMED String Sextet No. 1 in B-flat major Op. 18
 :PROPERTIES:
 :COMPOSER: Brahms, Johannes
 :COMPOSED: 1860
 :ARRANGEMENT: String Sextet
 :END:
 
-** Sonatas
-
-*** LEARNED Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015
-:PROPERTIES:
-:COMPOSER: Bach, Johann Sebastian
-:COMPOSED: 1723
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1
-:PROPERTIES:
-:COMPOSER: Beethoven, Ludwig van
-:COMPOSED: 1798
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Violin Sonata No.7, Op.30 No.2 in C minor
-:PROPERTIES:
-:COMPOSER: Beethoven, Ludwig van
-:COMPOSED: 1802
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** WIP The Violin Sonata No. 9, Op. 47 in A major "Kreutzer Sonata"
+* WIP The Violin Sonata No. 9, Op. 47 in A major "Kreutzer Sonata"
 :PROPERTIES:
 :COMPOSER: Beethoven, Ludwig van
 :COMPOSED: 1805
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** PERFORMED Violin Sonata No.1, Op.78
-:PROPERTIES:
-:COMPOSER: Brahms, Johannes
-:COMPOSED: 1879
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** LEARNED Violin Sonata No.2, Op.100
-:PROPERTIES:
-:COMPOSER: Brahms, Johannes
-:COMPOSED: 1886
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Violin Sonata No. 1 in A major, Op. 13
-:PROPERTIES:
-:COMPOSER: Fauré, Gabriel
-:COMPOSED: 1876
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Sonata in A minor for Piano and Violin
+* PERFORMED Sonata in A minor for Piano and Violin
 :PROPERTIES:
 :COMPOSER: Franck, César
 :COMPOSED: 1886
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** PERFORMED Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace
-:PROPERTIES:
-:COMPOSER: Grieg, Edvard
-:COMPOSED: 1867
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Violin Sonata in D Major, HWV 371 Mvts 1 & 2
-:PROPERTIES:
-:COMPOSER: Handel, George Frideric
-:COMPOSED: 1750
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Sonata No. 4 in E minor for Piano and Violin, K.304
+* PERFORMED Sonata No. 4 in E minor for Piano and Violin, K.304
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1778
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** PERFORMED Sonata No. 6 in G major for Piano and Violin, K.301
+* PERFORMED Sonata No. 6 in G major for Piano and Violin, K.301
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1778
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** LEARNED Sonata in B-flat Major, K. 375
+* LEARNED Sonata in B-flat Major, K. 375
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1781
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** PERFORMED Violin Sonata in B-flat major, K.454
+* PERFORMED Violin Sonata in B-flat major, K.454
 :PROPERTIES:
 :COMPOSER: Mozart, Wolfgang Amadeus
 :COMPOSED: 1784
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** LEARNED Violin Sonata No. 2
+* LEARNED Violin Sonata No. 2
 :PROPERTIES:
 :COMPOSER: Ravel, Maurice
 :COMPOSED: 1927
 :ARRANGEMENT: Violin and Piano
 :END:
 
-*** PERFORMED Violin Sonata No. 1 in D major, D.384
-:PROPERTIES:
-:COMPOSER: Schubert, Franz
-:COMPOSED: 1816
-:ARRANGEMENT: Violin and Piano
-:END:
-
-*** PERFORMED Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')
-:PROPERTIES:
-:COMPOSER: Tartini, Giuseppe
-:COMPOSED: 1799
-:ARRANGEMENT: Violin and Piano
-:END:
-
-** Other
-
-*** LEARNED Prelude a l'apres-midi d'un faune, L. 86
+* LEARNED Prelude a l'apres-midi d'un faune, L. 86
 :PROPERTIES:
 :COMPOSER: Debussy, Claude
 :COMPOSED: 1894
 :ARRANGEMENT: Large Ensemble
 :END:
 
-*** LEARNED Symphony No. 4 in G Mvmt. IV arr. Schoenberg
+* LEARNED Symphony No. 4 in G Mvmt. IV arr. Schoenberg
 :PROPERTIES:
 :COMPOSER: Mahler, Gustav
 :COMPOSED: 1900
 :ARRANGEMENT: Large Ensemble
 :END:
 
-*** PERFORMED Symphony Concertante, Op.55
+* PERFORMED Symphony Concertante, Op.55
 :PROPERTIES:
 :COMPOSER: Maurer, Ludwig Wilhelm
 :COMPOSED: 1831
 :ARRANGEMENT: Four Violins and Orchestra
 :END:
 
-*** LEARNED Kaiser (Emperor), Op. 437 arr. Schoenberg
+* LEARNED Kaiser (Emperor), Op. 437 arr. Schoenberg
 :PROPERTIES:
 :COMPOSER: Strauss, Johann
 :COMPOSED: 1889
 :ARRANGEMENT: Large Ensemble
 :END:
 
-*** LEARNED 6 Pieces for Orchestra
+* LEARNED 6 Pieces for Orchestra
 :PROPERTIES:
 :COMPOSER: Webern, Anton
 :COMPOSED: 1928

@@ -1,1211 +1,978 @@
 [
   {
     "title": "Partita No. 1 in B Minor, BWV 1002",
-    "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Partita No. 2 in D Minor, BWV 1004",
-    "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Partita No. 3 in E major, BWV 1006",
-    "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata No. 1 in G minor, BWV 1001",
-    "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata No. 2 in A minor, BWV 1003",
-    "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata No. 3 in C major, BWV 1005",
-    "category": "Violin Solo",
     "composer": "Bach, Johann Sebastian",
     "composed": "1720",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Una Limosna Por el Amore de Dios",
-    "category": "Violin Solo",
     "composer": "Barrios, Augustín",
     "composed": "1944",
     "arrangement": "Violin Solo"
   },
   {
     "title": "The Red Violin Caprices",
-    "category": "Violin Solo",
     "composer": "Corigliano, John",
     "composed": "1999",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Grand Caprice on Schubert's 'Der Erlkönig, D.328', Op. 26",
-    "category": "Violin Solo",
     "composer": "Ernst, Heinrich Wilhelm",
     "composed": "1854",
     "arrangement": "Violin Solo"
   },
   {
     "title": "The Last Rose of Summer, Polyphonic Study No. 6",
-    "category": "Violin Solo",
     "composer": "Ernst, Heinrich Wilhelm",
     "composed": "1864",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Brahms Violin Concerto Cadenza",
-    "category": "Violin Solo",
     "composer": "Heifetz, Jascha",
     "composed": "1940",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Recitativo und Scherzo-Caprice, Op.6",
-    "category": "Violin Solo",
     "composer": "Kreisler, Fritz",
     "composed": "1911",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Fiddle Dance Suite: 1. Sidestep Reel",
-    "category": "Violin Solo",
     "composer": "Marsalis, Wynton",
     "composed": "2018",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Perpetuum Mobile",
-    "category": "Violin Solo",
     "composer": "Novacek, Ottokar",
     "composed": "1895",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 01",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 02",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 03",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 04",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 05",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 06",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 07",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 08",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 09",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 10",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 11",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 12",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 13",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 14",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 15",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 16",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 17",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 18",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 19",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 20",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 21",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 22",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 23",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Caprice for solo violin, Op. 1 No. 24",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1817",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Violin Sonata No. 12 in E minor, Op. 3",
-    "category": "Violin Solo",
     "composer": "Paganini, Niccolò",
     "composed": "1819",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Visions: III. Lament for Jerusalem",
-    "category": "Violin Solo",
     "composer": "Rutter, John",
     "composed": "2016",
     "arrangement": "Violin Solo"
   },
   {
     "title": "L'arte del arco (\"The Art of Bowing\")",
-    "category": "Violin Solo",
     "composer": "Tartini, Giuseppe",
     "composed": "1798",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Chaconne, in G minor",
-    "category": "Violin Solo",
     "composer": "Vitali, Tomaso Antonio",
     "composed": "1745",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Légende, Op. 17",
-    "category": "Violin Solo",
     "composer": "Wieniawski, Henri",
     "composed": "1859",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Etudes-Caprices Op. 18, No. 4 in A minor",
-    "category": "Violin Solo",
     "composer": "Wieniawski, Henri",
     "composed": "1862",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Etudes-Caprices Op. 18, No. 5 in E major",
-    "category": "Violin Solo",
     "composer": "Wieniawski, Henri",
     "composed": "1862",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata for Solo Violin, Op. 27 No. 1 'Joseph Szigeti'",
-    "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 2 'Jacques Thibaud'",
-    "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 3 \"Ballade\"",
-    "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 4 'Fritz Kreisler'",
-    "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 5 'Mathieu Crickboom'",
-    "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
     "arrangement": "Violin Solo"
   },
   {
     "title": "Sonata for Solo Violin, Op. 27, No. 6 'Manuel Quiroga'",
-    "category": "Violin Solo",
     "composer": "Ysaÿe, Eugène",
     "composed": "1923",
     "arrangement": "Violin Solo"
   },
   {
     "title": "The Dounis Fundamental Trill Studies",
-    "category": "Exercises/Caprices",
     "composer": "Dounis, Demetrius Constantine",
     "composed": "1925",
     "arrangement": "Solo Exercise"
   },
   {
     "title": "The Dounis Violin Player's Daily Dozen",
-    "category": "Exercises/Caprices",
     "composer": "Dounis, Demetrius Constantine",
     "composed": "1925",
     "arrangement": "Solo Exercise"
   },
   {
     "title": "Das Skalensystem (Scale)",
-    "category": "Exercises/Caprices",
     "composer": "Flesch, Carl",
     "composed": "1926",
     "arrangement": "Solo Exercise"
   },
   {
     "title": "Études ou caprices",
-    "category": "Exercises/Caprices",
     "composer": "Kreutzer, Rodolphe",
     "composed": "1805",
     "arrangement": "Solo Exercise"
   },
   {
     "title": "24 Caprices for Solo Violin, Op.22",
-    "category": "Exercises/Caprices",
     "composer": "Rode, Pierre",
     "composed": "1819",
     "arrangement": "Solo Exercise"
   },
   {
     "title": "Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015",
-    "category": "Violin and Piano",
     "composer": "Bach, Johann Sebastian",
     "composed": "1723",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Romanian Folk Dances, Sz.56",
-    "category": "Violin and Piano",
     "composer": "Bartók, Béla",
     "composed": "1915",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Scherzo fantastique, Op.25 \"La ronde des Lutins\"",
-    "category": "Violin and Piano",
     "composer": "Bazzini, Antonio",
     "composed": "1853",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Romance, Op. 23",
-    "category": "Violin and Piano",
     "composer": "Beach, Amy",
     "composed": "1893",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1",
-    "category": "Violin and Piano",
     "composer": "Beethoven, Ludwig van",
     "composed": "1798",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No.7, Op.30 No.2 in C minor",
-    "category": "Violin and Piano",
     "composer": "Beethoven, Ludwig van",
     "composed": "1802",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No.1, Op.78",
-    "category": "Violin and Piano",
     "composer": "Brahms, Johannes",
     "composed": "1879",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No.2, Op.100",
-    "category": "Violin and Piano",
     "composer": "Brahms, Johannes",
     "composed": "1886",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Sicilienne",
-    "category": "Violin and Piano",
     "composer": "Dushkin, Samuel",
     "composed": "1924",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Romantic Pieces, Op. 75, Nos. 1 & 2",
-    "category": "Violin and Piano",
     "composer": "Dvořák, Antonín",
     "composed": "1887",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Salut d'Amour",
-    "category": "Violin and Piano",
     "composer": "Elgar, Edvard",
     "composed": "1888",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No. 1 in A major, Op. 13",
-    "category": "Violin and Piano",
     "composer": "Fauré, Gabriel",
     "composed": "1876",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Por Una Cabeza / Tango (arr. John Williams)",
-    "category": "Violin and Piano",
     "composer": "Gardel, Carlos",
     "composed": "2009",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Melodie (\"Dance of the Blessed Spirits\"), Orfeo ed Euridice",
-    "category": "Violin and Piano",
     "composer": "Gluck, Christoph Willibald",
     "composed": "1762",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace",
-    "category": "Violin and Piano",
     "composer": "Grieg, Edvard",
     "composed": "1867",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata in D Major, HWV 371 Mvts 1 & 2",
-    "category": "Violin and Piano",
     "composer": "Handel, George Frideric",
     "composed": "1750",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Allegro Brillante, Op. 19",
-    "category": "Violin and Piano",
     "composer": "Have, William ten",
     "composed": "1885",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Caprice",
-    "category": "Violin and Piano",
     "composer": "Kissine, Victor",
     "composed": "2011",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Sicilienne and Rigoudan",
-    "category": "Violin and Piano",
     "composer": "Kreisler, Fritz",
     "composed": "1910",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Tambourin Chinois, Op. 3",
-    "category": "Violin and Piano",
     "composer": "Kreisler, Fritz",
     "composed": "1910",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "4 Morceaux, Op.82",
-    "category": "Violin and Piano",
     "composer": "Moszkowski, Moritz",
     "composed": "1909",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Serenade No. 7 in D major, K. 250, \"Haffner\": IV. Rondo (arr. Kreisler)",
-    "category": "Violin and Piano",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1779",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "The Witches' Dance (arr. F. Kreisler)",
-    "category": "Violin and Piano",
     "composer": "Paganini, Niccolò",
     "composed": "1813",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Variations on 'I palpiti', Op.13",
-    "category": "Violin and Piano",
     "composer": "Paganini, Niccolò",
     "composed": "1828",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Danse Macabre, Op.40",
-    "category": "Violin and Piano",
     "composer": "Saint-Saëns, Camille",
     "composed": "1874",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Spanish Dances, Op.23 \"Zapateado\"",
-    "category": "Violin and Piano",
     "composer": "Sarasate, Pablo de",
     "composed": "1880",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Introduction et Tarantelle, Op. 43",
-    "category": "Violin and Piano",
     "composer": "Sarasate, Pablo de",
     "composed": "1899",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No. 1 in D major, D.384",
-    "category": "Violin and Piano",
     "composer": "Schubert, Franz",
     "composed": "1816",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Suite Italienne (I-IV)",
-    "category": "Violin and Piano",
     "composer": "Stravinsky, Igor",
     "composed": "1920",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')",
-    "category": "Violin and Piano",
     "composer": "Tartini, Giuseppe",
     "composed": "1799",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Concerto No. 1 in A minor",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Accolay, Jean-Baptiste",
     "composed": "1868",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Concerto for Violin & Orchestra (2005)",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Actor, Lee",
     "composed": "2005",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 2 in E major, BWV 1042",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Bach, Johann Sebastian",
     "composed": "1718",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto, Op. 14",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Barber, Samuel",
     "composed": "1939",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Bartok Violin Concerto No. 2",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Bartók, Béla",
     "composed": "1938",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto, Op.77",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Brahms, Johannes",
     "composed": "1878",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 1 in G minor, Op. 26",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Bruch, Max",
     "composed": "1866",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto, Op. 53",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Dvořák, Antonin",
     "composed": "1879",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Ballade for Violin and Orchestra, Op. 4, in A major",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Enescu, George",
     "composed": "1895",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Butterfly Lovers' Violin Concerto (梁祝小提琴协奏曲)",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Gang, Chen (陈钢) and Zhanhao, He (何占豪)",
     "composed": "1959",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto, Op. 82",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Glazunov, Aleksandr",
     "composed": "1904",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto in C Major, Op. 48",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Kabalevsky, Dmitry",
     "composed": "1948",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto in E Minor",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Konyus (Conus), Yuly",
     "composed": "1896",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto, Op. 64",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Mendelssohn, Felix",
     "composed": "1844",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 3 in G major, K.216",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1775",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 4 in D major, K.218",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1775",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 5 in A major, K. 219",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1775",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 1 in D Major, Op. 19",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Prokofiev, Sergei",
     "composed": "1917",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Concert Fantasia on Russian Themes, Op.33",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Rimsky-Korsakov, Nikolay",
     "composed": "1887",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Zigeunerweisen",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Sarasate, Pablo de",
     "composed": "1878",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "The Carmen Fantasy, Op. 25",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Sarasate, Pablo de",
     "composed": "1882",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 1",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Shostakovich, Dmitri",
     "composed": "1803",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto in D minor, Op. 47",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Sibelius, Jean",
     "composed": "1904",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Meditation, from Souvenir d'un lieu cher (“Memory of a Dear Place”), Op. 42, No. 1",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composed": "1878",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto in D major, Op. 35",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composed": "1878",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Concerto No.1 in E major, Op.8, RV 269, \"La primavera\" (Spring)",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Vivaldi, Antonio",
     "composed": "1723",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto in F minor, RV 297 'L'inverno' (\"Winter\")",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Vivaldi, Antonio",
     "composed": "1723",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto in B minor",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Walton, William",
     "composed": "1939",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "\"Carmen\" Fantasy for Violin and Orchestra",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Waxman, Franz",
     "composed": "1946",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 1, Op. 14",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Wieniawski, Henri",
     "composed": "1852",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "Violin Concerto No. 2, Op. 22",
-    "category": "Concertos & Works with Orchestra",
     "composer": "Wieniawski, Henri",
     "composed": "1862",
     "arrangement": "Concertos & Works with Orchestra"
   },
   {
     "title": "String Quartet No.2, Op.18 No.2",
-    "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1800",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No.5, Op.18 No.5",
-    "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1800",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 10, Op. 74",
-    "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1809",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 15 in A minor, Op. 132",
-    "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1825",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 14 in C# minor, Op. 131",
-    "category": "Chamber Music / String Quartet",
     "composer": "Beethoven, Ludwig van",
     "composed": "1826",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 4 \"United Quartet\"",
-    "category": "Chamber Music / String Quartet",
     "composer": "Cowell, Henry",
     "composed": "1936",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 13",
-    "category": "Chamber Music / String Quartet",
     "composer": "Dvořák, Antonín",
     "composed": "1895",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet Op. 20 No. 5 in F minor",
-    "category": "Chamber Music / String Quartet",
     "composer": "Haydn, Joseph",
     "composed": "1772",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 103, Op. 76 \"Emperor Quartet\"",
-    "category": "Chamber Music / String Quartet",
     "composer": "Haydn, Joseph",
     "composed": "1797",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet Op. 76 No. 6",
-    "category": "Chamber Music / String Quartet",
     "composer": "Haydn, Joseph",
     "composed": "1797",
     "arrangement": "String Quartet"
   },
   {
     "title": "Psycho Suite",
-    "category": "Chamber Music / String Quartet",
     "composer": "Herrmann, Bernard",
     "composed": "1960",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No.2 'Listy důvěrné'",
-    "category": "Chamber Music / String Quartet",
     "composer": "Janáček, Leoš",
     "composed": "1928",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 19 in C major, K. 465 \"Dissonance\"",
-    "category": "Chamber Music / String Quartet",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1785",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 20 in D, K.499 \"Hoffmeister\": IV. Allegro",
-    "category": "Chamber Music / String Quartet",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1786",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No.23 in F major, K.590",
-    "category": "Chamber Music / String Quartet",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1790",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 13, D 804 \"Rosamunde\"",
-    "category": "Chamber Music / String Quartet",
     "composer": "Schubert, Franz",
     "composed": "1824",
     "arrangement": "String Quartet"
   },
   {
     "title": "String Quartet No. 14 in D minor, D. 810 \"Death and the Maiden\"",
-    "category": "Chamber Music / String Quartet",
     "composer": "Schubert, Franz",
     "composed": "1824",
     "arrangement": "String Quartet"
   },
   {
     "title": "Piano Trio No. 1 in D minor, Op. 32",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Arensky, Anton",
     "composed": "1894",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio in C Minor, Op. 1, No. 3",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Beethoven, Ludwig van",
     "composed": "1795",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio in E-flat Major, Op. 1, No. 1",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Beethoven, Ludwig van",
     "composed": "1795",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 2 in C Major, Op. 87",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Brahms, Johannes",
     "composed": "1882",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 4 in E minor, Op. 90, B. 166 \"Dumky\"",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Dvořák, Antonin",
     "composed": "1891",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 1 in D Minor, Op. 49",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Mendelssohn, Felix",
     "composed": "1839",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Primavera porteña (Spring) Arr. Piano Trio",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Piazzolla, Astor",
     "composed": "1970",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 2 in F major, Op. 80",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Schumann, Robert",
     "composed": "1847",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 3 in G minor",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Schumann, Robert",
     "composed": "1851",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 1, Op. 8, in C minor",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Shostakovich, Dmitri",
     "composed": "1923",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Trio No. 2 in E minor, Op. 67",
-    "category": "Chamber Music / Piano Trio",
     "composer": "Shostakovich, Dmitri",
     "composed": "1944",
     "arrangement": "Piano Trio"
   },
   {
     "title": "Piano Quintet, Op. 34 (Mvmt. I)",
-    "category": "Chamber Music / Piano Quintet",
     "composer": "Brahms, Johannes",
     "composed": "1865",
     "arrangement": "Piano Quintet"
   },
   {
     "title": "Piano Quintet in A major, Op. 81",
-    "category": "Chamber Music / Piano Quintet",
     "composer": "Dvořák, Antonin",
     "composed": "1887",
     "arrangement": "Piano Quintet"
   },
   {
     "title": "Piano Quintet in G minor, Op. 57 (Mvmt. I)",
-    "category": "Chamber Music / Piano Quintet",
     "composer": "Shostakovich, Dmitri",
     "composed": "1940",
     "arrangement": "Piano Quintet"
   },
   {
     "title": "String Quintet No.2, Op.87",
-    "category": "Chamber Music / String Quintet",
     "composer": "Mendelssohn, Felix",
     "composed": "1845",
     "arrangement": "String Quintet"
   },
   {
     "title": "String Quintet, D.956",
-    "category": "Chamber Music / String Quintet",
     "composer": "Schubert, Franz",
     "composed": "1828",
     "arrangement": "String Quintet"
   },
   {
     "title": "String Sextet No. 1 in B-flat major Op. 18",
-    "category": "Chamber Music / String Sextet",
     "composer": "Brahms, Johannes",
     "composed": "1860",
     "arrangement": "String Sextet"
   },
   {
-    "title": "Sonata No. 2 for Violin and Harpsichord in A Major, BWV 1015",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Bach, Johann Sebastian",
-    "composed": "1723",
-    "arrangement": "Violin and Piano"
-  },
-  {
-    "title": "Violin Sonata No. 2 in A major, Op. 12, No. 2, Mvt 1",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Beethoven, Ludwig van",
-    "composed": "1798",
-    "arrangement": "Violin and Piano"
-  },
-  {
-    "title": "Violin Sonata No.7, Op.30 No.2 in C minor",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Beethoven, Ludwig van",
-    "composed": "1802",
-    "arrangement": "Violin and Piano"
-  },
-  {
     "title": "The Violin Sonata No. 9, Op. 47 in A major \"Kreutzer Sonata\"",
-    "category": "Chamber Music / Sonatas",
     "composer": "Beethoven, Ludwig van",
     "composed": "1805",
     "arrangement": "Violin and Piano"
   },
   {
-    "title": "Violin Sonata No.1, Op.78",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Brahms, Johannes",
-    "composed": "1879",
-    "arrangement": "Violin and Piano"
-  },
-  {
-    "title": "Violin Sonata No.2, Op.100",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Brahms, Johannes",
-    "composed": "1886",
-    "arrangement": "Violin and Piano"
-  },
-  {
-    "title": "Violin Sonata No. 1 in A major, Op. 13",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Fauré, Gabriel",
-    "composed": "1876",
-    "arrangement": "Violin and Piano"
-  },
-  {
     "title": "Sonata in A minor for Piano and Violin",
-    "category": "Chamber Music / Sonatas",
     "composer": "Franck, César",
     "composed": "1886",
     "arrangement": "Violin and Piano"
   },
   {
-    "title": "Violin Sonata No.2, Op. 13, Mvt 1 Lento doloroso–Allegro vivace",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Grieg, Edvard",
-    "composed": "1867",
-    "arrangement": "Violin and Piano"
-  },
-  {
-    "title": "Violin Sonata in D Major, HWV 371 Mvts 1 & 2",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Handel, George Frideric",
-    "composed": "1750",
-    "arrangement": "Violin and Piano"
-  },
-  {
     "title": "Sonata No. 4 in E minor for Piano and Violin, K.304",
-    "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1778",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Sonata No. 6 in G major for Piano and Violin, K.301",
-    "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1778",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Sonata in B-flat Major, K. 375",
-    "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1781",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata in B-flat major, K.454",
-    "category": "Chamber Music / Sonatas",
     "composer": "Mozart, Wolfgang Amadeus",
     "composed": "1784",
     "arrangement": "Violin and Piano"
   },
   {
     "title": "Violin Sonata No. 2",
-    "category": "Chamber Music / Sonatas",
     "composer": "Ravel, Maurice",
     "composed": "1927",
     "arrangement": "Violin and Piano"
   },
   {
-    "title": "Violin Sonata No. 1 in D major, D.384",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Schubert, Franz",
-    "composed": "1816",
-    "arrangement": "Violin and Piano"
-  },
-  {
-    "title": "Violin Sonata in G minor, B.g5 (Devil's Trill Sonata/'Le trille du diable')",
-    "category": "Chamber Music / Sonatas",
-    "composer": "Tartini, Giuseppe",
-    "composed": "1799",
-    "arrangement": "Violin and Piano"
-  },
-  {
     "title": "Prelude a l'apres-midi d'un faune, L. 86",
-    "category": "Chamber Music / Other",
     "composer": "Debussy, Claude",
     "composed": "1894",
     "arrangement": "Large Ensemble"
   },
   {
     "title": "Symphony No. 4 in G Mvmt. IV arr. Schoenberg",
-    "category": "Chamber Music / Other",
     "composer": "Mahler, Gustav",
     "composed": "1900",
     "arrangement": "Large Ensemble"
   },
   {
     "title": "Symphony Concertante, Op.55",
-    "category": "Chamber Music / Other",
     "composer": "Maurer, Ludwig Wilhelm",
     "composed": "1831",
     "arrangement": "Four Violins and Orchestra"
   },
   {
     "title": "Kaiser (Emperor), Op. 437 arr. Schoenberg",
-    "category": "Chamber Music / Other",
     "composer": "Strauss, Johann",
     "composed": "1889",
     "arrangement": "Large Ensemble"
   },
   {
     "title": "6 Pieces for Orchestra",
-    "category": "Chamber Music / Other",
     "composer": "Webern, Anton",
     "composed": "1928",
     "arrangement": "Large Ensemble"

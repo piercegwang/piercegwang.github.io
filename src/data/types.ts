@@ -38,7 +38,6 @@ export interface Recording {
 
 export interface RepertoireItem {
   title: string;
-  category: string;
   composer?: string;
   composed?: string;
   arrangement?: string;

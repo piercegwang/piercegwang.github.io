@@ -22,7 +22,7 @@ All content is in =content/=:
 
 - =events.org=: one headline per event. Properties: =CUSTOM_ID=, =START= (a timestamp with the local time), =TZ= (for example =America/New_York=), =VENUE=, =ORG=, =LINK=. The body is the description.
 - =media.org=: one headline per recording. Properties: =TYPE= (=video= or =audio=), =URL= (the YouTube link; the video ID is read from it), =COMPOSER=, =WORK=, =PERFORMERS=, =RECORDED= (a date), =EVENT= (an event =CUSTOM_ID=, for a link back), and tags for the genre filter. =FEATURED= puts it first. =NEEDS_REVIEW= marks details still to be confirmed.
-- =repertoire.org=: one headline per work. Properties: =COMPOSER=, =COMPOSED=, =ARRANGEMENT=. The category is the headline's outline path (parent headings joined with " / "). The site no longer shows practice status, so the TODO keywords are not exported.
+- =repertoire.org=: one top-level headline per work. Properties: =COMPOSER=, =COMPOSED=, =ARRANGEMENT=. The site no longer shows practice status, so the TODO keywords are not exported.
 - =bio.org= and =studio.org=: prose sections. Each section has a =CUSTOM_ID=.
 
 After editing, run =npm run export=. The exporter stops with an error if a required property is missing, if a =CUSTOM_ID= is repeated, if a timestamp can't be read, or if a recording's =EVENT= names an event that doesn't exist.

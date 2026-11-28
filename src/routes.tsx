@@ -30,7 +30,7 @@ const seo = {
   },
   repertoire: {
     title: "Repertoire",
-    description: "Repertoire of violinist Pierce Wang, searchable by composer and category.",
+    description: "Repertoire of violinist Pierce Wang, searchable by composer and arrangement.",
     path: "/repertoire",
   },
   biography: {
