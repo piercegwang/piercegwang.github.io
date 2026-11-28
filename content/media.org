@@ -1,0 +1,67 @@
+#+title: Media
+#+startup: overview
+
+# One headline per selected recording. Videos are unlisted YouTube uploads.
+#   TYPE         video (audio may be added later)
+#   URL          the YouTube link
+#   EVENT        CUSTOM_ID of the matching event in events.org (optional)
+#   FEATURED     t to pin to the home page and the top of /media
+#   NEEDS_REVIEW t while performers or dates are still unconfirmed. Remove once checked
+#   Headline tags are filters on /media (e.g. :sonata:, :chamber:)
+
+* Fauré: Violin Sonata No. 1 in A major                              :sonata:
+:PROPERTIES:
+:CUSTOM_ID: faure-sonata-1
+:TYPE: video
+:URL: https://www.youtube.com/watch?v=nkDAhipnlGY
+:COMPOSER: Fauré, Gabriel
+:WORK: Violin Sonata No. 1 in A major
+:PERFORMERS: Pierce Wang, violin; pianist to confirm
+:RECORDED: <2024-10-16>
+:EVENT: 2024-10-16-sonatenabend-246
+:FEATURED: t
+:NEEDS_REVIEW: t
+:END:
+Sonatenabend CCXLVI.
+
+* Schubert: String Quintet in C major                                :chamber:
+:PROPERTIES:
+:CUSTOM_ID: schubert-string-quintet
+:TYPE: video
+:URL: https://youtu.be/Gq0mb0ivIcs
+:COMPOSER: Schubert, Franz
+:WORK: String Quintet in C major
+:PERFORMERS: Pierce Wang and Vibha Jankiraman, violin; Davin Mar, viola; Kyle Pinzon and Tessa Nysetvoid, cello
+:RECORDED: <2025-08-07>
+:EVENT: 2025-08-07-norfolk-schubert
+:NEEDS_REVIEW: t
+:END:
+Norfolk Chamber Music Festival.
+
+* Schumann: Piano Trio No. 2 in F major                              :chamber:trio:
+:PROPERTIES:
+:CUSTOM_ID: schumann-piano-trio-2
+:TYPE: video
+:URL: https://youtu.be/-RuibffyLgY
+:COMPOSER: Schumann, Robert
+:WORK: Piano Trio No. 2 in F major
+:PERFORMERS: Pierce Wang, violin; Tessa Nysetvoid, cello; Robert Levinger, piano
+:RECORDED: <2025-07-12>
+:EVENT: 2025-07-12-norfolk-trios
+:NEEDS_REVIEW: t
+:END:
+Norfolk Chamber Music Festival.
+
+* Beethoven: String Quartet No. 15 in A minor, Op. 132              :chamber:quartet:
+:PROPERTIES:
+:CUSTOM_ID: beethoven-op-132
+:TYPE: video
+:URL: https://youtu.be/lRAGBDXExyw
+:COMPOSER: Beethoven, Ludwig van
+:WORK: String Quartet No. 15 in A minor, Op. 132
+:PERFORMERS: Pierce Wang and Esme Arias-Kim, violin; Sam Rosenthal, viola; Catherine Yates, cello
+:RECORDED: <2025-06-20>
+:EVENT: 2025-06-20-perlman-beethoven-132
+:NEEDS_REVIEW: t
+:END:
+Perlman Music Program.

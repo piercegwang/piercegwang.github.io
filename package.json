@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite-react-ssg build",
     "preview": "vite preview",
+    "export": "emacs --batch -l scripts/export-org.el",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

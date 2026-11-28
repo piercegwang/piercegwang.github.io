@@ -1,0 +1,301 @@
+#+title: Events
+#+startup: overview
+
+# Each event is a headline with a property drawer.
+#   START  active timestamp of the concert, in local time at the venue
+#   TZ     IANA time zone of the venue (defaults to America/New_York)
+#   VENUE, ORG  where it happened
+#   LINK   optional event page
+#   CUSTOM_ID  stable id (also the anchor on /events and the target of media :EVENT:)
+#
+# Recordings do not live here. They are linked from content/media.org.
+# Upcoming versus past is decided in the browser by comparing START to now.
+
+* Paganini: 24 Caprices for Solo Violin, Op. 1
+:PROPERTIES:
+:CUSTOM_ID: 2026-08-22-caprices-sfcm
+:START: <2026-08-22 17:00>
+:TZ: America/Los_Angeles
+:VENUE: Caroline H. Hume Concert Hall
+:ORG: San Francisco Conservatory of Music
+:END:
+Niccolò Paganini, 24 Caprices for Solo Violin, Op. 1
+
+* Composition Concert
+:PROPERTIES:
+:CUSTOM_ID: 2026-04-13-composition-concert
+:START: <2026-04-13 19:30>
+:TZ: America/New_York
+:VENUE: Paul Hall
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/178911/composition-concert
+:END:
+- Jonah Cohen, String Octet
+
+* Jonah Cohen, Composition
+:PROPERTIES:
+:CUSTOM_ID: 2026-04-01-jonah-cohen-composition
+:START: <2026-04-01 14:00>
+:TZ: America/New_York
+:VENUE: Morse Hall
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/183991/jonah-cohen-composition
+:END:
+- Jonah Cohen, The G-d Clause
+
+* Collaborative Piano
+:PROPERTIES:
+:CUSTOM_ID: 2026-03-27-llerena-collaborative-piano
+:START: <2026-03-27 20:00>
+:TZ: America/New_York
+:VENUE: Paul Hall
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/180936/giancarlo-llerena-collaborative-piano
+:END:
+- Giancarlo Llerena, collaborative piano
+- Clara Schumann, 3 Romances, Op. 22
+
+* Sonatenabend
+:PROPERTIES:
+:CUSTOM_ID: 2026-03-25-sonatenabend
+:START: <2026-03-25 18:00>
+:TZ: America/New_York
+:VENUE: Paul Hall
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/178781/sonatenabend
+:END:
+- Clara Schumann, 3 Romances, Op. 22
+
+* Paganini: 24 Caprices, Part I "Hello, Mr. Paganini"
+:PROPERTIES:
+:CUSTOM_ID: 2026-03-19-paganini-part-1
+:START: <2026-03-19 17:30>
+:TZ: America/New_York
+:VENUE: The Juilliard Station
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/184441/rush-hour-performance
+:END:
+- Niccolò Paganini, 24 Caprices for Solo Violin, Op. 1 (Part I)
+
+* Paganini: 24 Caprices, Part II
+:PROPERTIES:
+:CUSTOM_ID: 2026-03-20-paganini-part-2
+:START: <2026-03-20 20:00>
+:TZ: America/New_York
+:VENUE: Paul Recital Hall
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/180906/pierce-graycen-wang-violin
+:END:
+- Niccolò Paganini, 24 Caprices for Solo Violin, Op. 1 (Part II)
+
+* Maurer: Symphony Concertante, Op. 55
+:PROPERTIES:
+:CUSTOM_ID: 2025-08-08-norfolk-maurer
+:START: <2025-08-08 20:00>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Maurer, Symphony Concertante, Op. 55
+- Tai Murray, Lingyu Dong, Kailey Yun, and Pierce Wang, violin
+- Michael Davidman, piano
+
+* Schubert: String Quintet in C major
+:PROPERTIES:
+:CUSTOM_ID: 2025-08-07-norfolk-schubert
+:START: <2025-08-07 19:30>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Schubert, String Quintet in C major
+- Pierce Wang and Vibha Jankiraman, violin
+- Davin Mar, viola
+- Kyle Pinzon and Tessa Nysetvoid, cello
+
+* Janáček: String Quartet No. 2 "Intimate Letters"
+:PROPERTIES:
+:CUSTOM_ID: 2025-08-02-norfolk-janacek
+:START: <2025-08-02 10:30>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Janáček, String Quartet No. 2 "Intimate Letters"
+- Pierce Wang and Kailey Yun, violin
+- Abigail Smith, viola
+- William Suh, cello
+
+* Beethoven: String Quartet Op. 18 No. 5 in A major
+:PROPERTIES:
+:CUSTOM_ID: 2025-07-26-norfolk-beethoven-op18-5
+:START: <2025-07-26 10:30>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Beethoven, String Quartet Op. 18 No. 5 in A major
+- Ashley Tsai and Pierce Wang, violin
+- Davin Mar, viola
+- Emil Olejnik, cello
+
+* Hermann: Psycho Suite
+:PROPERTIES:
+:CUSTOM_ID: 2025-07-18-norfolk-hermann
+:START: <2025-07-18 20:00>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Hermann, Psycho Suite
+- Vibha Janakiraman and Pierce Wang, violin
+- Lourdes Pinney, viola
+- Lila Holyoke, cello
+
+* Shostakovich and Schumann: Piano Trios
+:PROPERTIES:
+:CUSTOM_ID: 2025-07-12-norfolk-trios
+:START: <2025-07-12 10:30>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Shostakovich, Piano Trio No. 1 in C minor
+- Pierce Wang, violin; Tessa Nysetvoid, cello; Hyejin Park, piano
+- Schumann, Piano Trio No. 2 in F major
+- Pierce Wang, violin; Tessa Nysetvoid, cello; Robert Levinger, piano
+
+* Tower: Petroushskates
+:PROPERTIES:
+:CUSTOM_ID: 2025-07-04-norfolk-tower
+:START: <2025-07-04 20:00>
+:TZ: America/New_York
+:VENUE: The Music Shed
+:ORG: Norfolk Chamber Music Festival
+:END:
+- Joan Tower, Petroushskates
+- Ben Smith, flute; Katelyn Poetker, clarinet; Pierce Wang, violin; Emil Olejnik, cello; Hyejin Park, piano
+
+* Beethoven: String Quartet Op. 132
+:PROPERTIES:
+:CUSTOM_ID: 2025-06-20-perlman-beethoven-132
+:START: <2025-06-20 19:30>
+:TZ: America/New_York
+:VENUE: Clark Hall
+:ORG: The Perlman Music Program
+:END:
+- Beethoven, String Quartet Op. 132
+- Pierce Wang and Esme Arias-Kim, violin
+- Sam Rosenthal, viola
+- Catherine Yates, cello
+
+* Beethoven: String Quartet Op. 18 No. 2
+:PROPERTIES:
+:CUSTOM_ID: 2025-05-04-beethoven-op18-2
+:START: <2025-05-04 17:30>
+:TZ: America/New_York
+:VENUE: Morse Hall
+:ORG: The Juilliard School
+:END:
+- Beethoven, String Quartet Op. 18 No. 2
+- Pierce Wang and Eleanor Shen, violin
+- Leslie Ashworth, viola
+- Boubacar Diallo, cello
+
+* Jonah Cohen: The G-D Clause for Piano Trio
+:PROPERTIES:
+:CUSTOM_ID: 2025-04-30-cohen-gd-clause
+:START: <2025-04-30 13:00>
+:TZ: America/New_York
+:VENUE: Alice Tully Hall
+:END:
+- Jonah Cohen, The G-D Clause for Piano Trio
+- Wednesdays at 1
+
+* JJ Silvey, DMA Oboe Recital
+:PROPERTIES:
+:CUSTOM_ID: 2025-04-26-silvey-oboe
+:START: <2025-04-26 20:30>
+:TZ: America/New_York
+:VENUE: Morse Hall
+:ORG: The Juilliard School
+:END:
+- Benjamin Britten, Phantasy Quartet, Op. 2
+- JJ Silvey, oboe; Elena Ariza, cello; Jeremy Klein, viola; Pierce Wang, violin
+
+* Mahler: Symphony No. 3
+:PROPERTIES:
+:CUSTOM_ID: 2025-04-14-carnegie-mahler
+:START: <2025-04-14 19:30>
+:TZ: America/New_York
+:VENUE: Stern Auditorium, Perelman Stage
+:ORG: Carnegie Hall
+:END:
+- The Juilliard Symphony, conducted by David Robertson
+- Gustav Mahler, Symphony No. 3
+
+* Jiwoo Yun: Collaborative Piano Graduation Recital
+:PROPERTIES:
+:CUSTOM_ID: 2025-04-08-szymanowski-recital
+:START: <2025-04-08 20:00>
+:TZ: America/New_York
+:VENUE: Paul Hall
+:ORG: The Juilliard School
+:END:
+- Karol Szymanowski, Violin Sonata No. 1
+
+* Sonatenabend CCXLVI
+:PROPERTIES:
+:CUSTOM_ID: 2024-10-16-sonatenabend-246
+:START: <2024-10-16 18:00>
+:TZ: America/New_York
+:END:
+- Gabriel Fauré, Violin Sonata No. 1
+
+* Sonatenabend CCXLV
+:PROPERTIES:
+:CUSTOM_ID: 2024-10-02-sonatenabend-245
+:START: <2024-10-02 18:00>
+:TZ: America/New_York
+:END:
+- Wolfgang Amadeus Mozart, Sonata for Piano and Violin, K. 304
+
+* Senior Boncert
+:PROPERTIES:
+:CUSTOM_ID: 2024-05-05-senior-boncert
+:START: <2024-05-05 20:00>
+:TZ: America/New_York
+:END:
+- Violin Sonata in C major, CPE Bach
+- Violin Sonata No. 7, Op. 30 No. 2 in C minor, Beethoven
+- Intermission
+- Violin Concerto, Op. 77, Brahms
+
+* The Ysaÿe Project
+:PROPERTIES:
+:CUSTOM_ID: 2023-01-27-ysaye-project
+:START: <2023-01-27 20:00>
+:TZ: America/New_York
+:END:
+- Eugène Ysaÿe, Sonatas Nos. 1 to 6 for Solo Violin
+
+* Juilliard SQS: Beethovenathon Concert
+:PROPERTIES:
+:CUSTOM_ID: 2022-05-01-beethovenathon
+:START: <2022-05-01 15:30>
+:TZ: America/New_York
+:ORG: The Juilliard School
+:LINK: https://www.juilliard.edu/event/155636/chamber-music-recital
+:END:
+- Beethoven, String Quartet Op. 131
+- Sophia Werner and Pierce Wang, violin; Lou Jantzen, viola; Noah Chen, cello
+
+* Juilliard Focus Festival Chamber Concert
+:PROPERTIES:
+:CUSTOM_ID: 2022-01-25-focus-festival
+:START: <2022-01-25 19:30>
+:TZ: America/New_York
+:ORG: The Juilliard School
+:END:
+- Walter Piston, String Quartet No. 3
+- Sophia Werner and Pierce Wang, violin; Lou Jantzen, viola; Noah Chen, cello
