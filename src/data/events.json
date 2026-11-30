@@ -15,7 +15,10 @@
     "timezone": "America/Los_Angeles",
     "venue": "Caroline H. Hume Concert Hall",
     "organization": "San Francisco Conservatory of Music",
-    "body": "<p>\nNiccolò Paganini, 24 Caprices for Solo Violin, Op. 1</p>"
+    "body": "<p>\nNiccolò Paganini, 24 Caprices for Solo Violin, Op. 1</p>",
+    "media": [
+      "paganini-no-12"
+    ]
   },
   {
     "id": "2026-04-13-composition-concert",

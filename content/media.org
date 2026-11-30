@@ -38,7 +38,20 @@ Norfolk Chamber Music Festival.
 :END:
 Sonatenabend CCXLVI.
 
-* Schubert: String Quintet in C major                                :chamber:
+* Paganini: Caprice for solo violin, Op. 1 No. 12 in A-flat Major
+:PROPERTIES:
+:CUSTOM_ID: paganini-no-12
+:TYPE:     video
+:URL:      https://youtu.be/-S7W92nF-m4
+:COMPOSER: Paganini, Niccolò
+:WORK: Caprice for solo violin, Op. 1 No. 12 in A-flat major
+:PERFORMERS: Pierce Wang, violin
+:RECORDED: <2026-08-22 Sat>
+:EVENT: 2026-08-22-caprices-sfcm
+:NEEDS_REVIEW: nil
+:END:
+
+* Schubert: String Quintet in C major :chamber:
 :PROPERTIES:
 :CUSTOM_ID: schubert-string-quintet
 :TYPE: video

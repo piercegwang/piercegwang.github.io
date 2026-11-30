@@ -37,6 +37,22 @@
     "body": "<p>\nSonatenabend CCXLVI.</p>"
   },
   {
+    "id": "paganini-no-12",
+    "title": "Paganini: Caprice for solo violin, Op. 1 No. 12 in A-flat Major",
+    "type": "video",
+    "url": "https://youtu.be/-S7W92nF-m4",
+    "youtubeId": "-S7W92nF-m4",
+    "composer": "Paganini, Niccolò",
+    "work": "Caprice for solo violin, Op. 1 No. 12 in A-flat major",
+    "performers": "Pierce Wang, violin",
+    "recorded": "2026-08-22",
+    "eventId": "2026-08-22-caprices-sfcm",
+    "featured": false,
+    "needsReview": false,
+    "tags": [],
+    "body": null
+  },
+  {
     "id": "schubert-string-quintet",
     "title": "Schubert: String Quintet in C major",
     "type": "video",
